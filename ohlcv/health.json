@@ -90,7 +90,7 @@
   {
    "date": "2026-11-27",
    "history": 731,
-   "daily": 2617,
+   "daily": 2611,
    "state": "history incomplete"
   }
  ],
@@ -98,7 +98,7 @@
   {
    "kind": "history_incomplete",
    "date": "2026-11-27",
-   "detail": "history has 731 of ~2575 stocks; the daily file has 2617",
+   "detail": "history has 731 of ~2575 stocks; the daily file has 2611",
    "fixable": true
   },
   {
@@ -127,5 +127,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-11-29T21:46:39Z"
+ "generated_utc": "2026-11-30T13:44:15Z"
 }
