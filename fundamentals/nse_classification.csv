@@ -43,6 +43,7 @@ GVPTECH,GVP Infotech Limited,INE382T01030,BE,Information Technology,Information 
 HECPROJECT,HEC Infra Projects Limited,INE558R01013,EQ,Industrials,Construction,Construction,Civil Construction,kept:yahoo:Engineering & Construction (matches 69% of 95 BSE-classified stocks)
 HINDCON,Hindcon Chemicals Limited,INE642Y01029,BE,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals,override
 ICEMAKE,Ice Make Refrigeration Limited,INE520Y01019,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
+INTERARCH,Interarch Building Solutions Limited,INE00M901018,EQ,Industrials,Construction,Construction,Civil Construction,kept:bse:ComHeader
 IRISDOREME,Iris Clothings Limited,INE01GN01025,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,kept:yahoo:Apparel Manufacturing (matches 77% of 26 BSE-classified stocks)
 JAIPURKURT,Nandani Creation Limited,INE696V01013,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,kept:yahoo:Apparel Manufacturing (matches 77% of 26 BSE-classified stocks)
 JMA,Jullundur Motor Agency (Delhi) Limited,INE412C01023,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,kept:yahoo:Auto Parts (matches 83% of 95 BSE-classified stocks)
@@ -1152,7 +1153,6 @@ INSECTICID,Insecticides (India) Limited,INE070I01018,EQ,Commodities,Chemicals,Fe
 INSPIRISYS,Inspirisys Solutions Limited,INE020G01017,EQ,Information Technology,Information Technology,IT - Services,IT Enabled Services,bse:ComHeader
 INTELLECT,Intellect Design Arena Limited,INE306R01017,EQ,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting,bse:ComHeader
 INTENTECH,Intense Technologies Limited,INE781A01025,EQ,Information Technology,Information Technology,IT - Services,IT Enabled Services,bse:ComHeader
-INTERARCH,Interarch Building Solutions Limited,INE00M901018,EQ,Industrials,Construction,Construction,Civil Construction,bse:ComHeader
 INTLCONV,International Conveyors Limited,INE575C01027,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,bse:ComHeader
 INVENTURE,Inventure Growth & Securities Limited,INE878H01024,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,bse:ComHeader
 INVPRECQ,Investment & Precision Castings Limited,INE155E01016,BE,Industrials,Capital Goods,Industrial Products,Castings & Forgings,bse:ComHeader
@@ -2601,6 +2601,7 @@ ZUARI,Zuari Agro Chemicals Limited,INE840M01016,EQ,Commodities,Chemicals,Fertili
 ZUARIIND,ZUARI INDUSTRIES LIMITED,INE217A01012,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,bse:ComHeader
 ZYDUSLIFE,Zydus Lifesciences Limited,INE010B01027,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,bse:ComHeader
+SPECTSTM,Spectrum Talent Management Limited,INE0OL001018,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,yahoo:Staffing & Employment Services (matches 80% of 5 BSE-classified stocks)
 GFSTEELS,,,BE,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 ICICIPRULI,,,EQ,Financial Services,Financial Services,Insurance,Life Insurance,override
 CLCIND,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
