@@ -1,16 +1,15 @@
 {
- "when": "2026-11-27T22:26:09.633714Z",
+ "when": "2026-12-01T04:23:34.688786Z",
  "range": [
-  "2026-11-20",
-  "2026-11-27"
+  "2026-11-24",
+  "2026-12-01"
  ],
  "stocks_requested": 2620,
- "fetched": 2599,
+ "fetched": 2600,
  "empty": [
   "ELCIDIN",
   "WILLAMAGOR",
-  "KALYANI",
-  "MAHACOAL"
+  "KALYANI"
  ],
  "no_upstox_key": [
   "ABCOTS",
@@ -32,7 +31,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 10572,
+ "bars": 10381,
  "complete": true,
  "stopped_early": false,
  "years_written": [
