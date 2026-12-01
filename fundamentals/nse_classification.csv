@@ -103,6 +103,7 @@ SILGO,Silgo Retail Limited,INE01II01013,EQ,Consumer Discretionary,Consumer Durab
 SINTERCOM,Sintercom India Limited,INE129Z01016,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,kept:yahoo:Auto Parts (matches 83% of 95 BSE-classified stocks)
 SONAMLTD,SONAM LIMITED,INE00LM01029,BE,Consumer Discretionary,Consumer Durables,Consumer Durables,Houseware,override
 SPCENET,Spacenet Enterprises India Limited,INE970N01027,EQ,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech),override
+SPECTSTM,Spectrum Talent Management Limited,INE0OL001018,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,kept:yahoo:Staffing & Employment Services (matches 80% of 5 BSE-classified stocks)
 STEELCITY,Steel City Securities Limited,INE395H01011,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,override
 SUMIT,Sumit Woods Limited,INE748Z01013,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,kept:yahoo:Real Estate - Development (matches 92% of 63 BSE-classified stocks)
 TARACHAND,Tara Chand InfraLogistic Solutions Limited,INE555Z01020,EQ,Services,Services,Transport Services,Logistics Solution Provider,override
@@ -2601,7 +2602,6 @@ ZUARI,Zuari Agro Chemicals Limited,INE840M01016,EQ,Commodities,Chemicals,Fertili
 ZUARIIND,ZUARI INDUSTRIES LIMITED,INE217A01012,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,bse:ComHeader
 ZYDUSLIFE,Zydus Lifesciences Limited,INE010B01027,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,bse:ComHeader
-SPECTSTM,Spectrum Talent Management Limited,INE0OL001018,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,yahoo:Staffing & Employment Services (matches 80% of 5 BSE-classified stocks)
 GFSTEELS,,,BE,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 ICICIPRULI,,,EQ,Financial Services,Financial Services,Insurance,Life Insurance,override
 CLCIND,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
