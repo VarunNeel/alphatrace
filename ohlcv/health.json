@@ -1,14 +1,8 @@
 {
  "status": "warn",
- "last_history_date": "2026-11-27",
- "universe": 2575,
+ "last_history_date": "2026-12-01",
+ "universe": 2576,
  "days": [
-  {
-   "date": "2026-11-06",
-   "history": 2610,
-   "daily": 2607,
-   "state": "ok"
-  },
   {
    "date": "2026-11-09",
    "history": 2610,
@@ -71,40 +65,172 @@
   },
   {
    "date": "2026-11-25",
-   "history": 2609,
+   "history": 2594,
    "daily": 2608,
    "state": "ok"
   },
   {
    "date": "2026-11-26",
-   "history": 2609,
+   "history": 2594,
    "daily": 2610,
    "state": "ok"
   },
   {
    "date": "2026-11-27",
-   "history": 731,
+   "history": 2595,
    "daily": 2611,
-   "state": "history incomplete"
+   "state": "ok"
   },
   {
    "date": "2026-11-30",
-   "history": 0,
-   "daily": 2606,
+   "history": 847,
+   "daily": 2613,
    "state": "history incomplete"
+  },
+  {
+   "date": "2026-12-01",
+   "history": 2592,
+   "daily": 2595,
+   "state": "history is a snapshot"
   }
  ],
  "issues": [
   {
    "kind": "history_incomplete",
-   "date": "2026-11-27",
-   "detail": "history has 731 of ~2575 stocks; the daily file has 2611",
+   "date": "2026-11-30",
+   "detail": "history has 847 of ~2576 stocks; the daily file has 2613",
    "fixable": true
   },
   {
-   "kind": "history_incomplete",
-   "date": "2026-11-30",
-   "detail": "history has 0 of ~2575 stocks; the daily file has 2606",
+   "kind": "history_stale",
+   "date": "2026-12-01",
+   "detail": "1108 of 2568 closes differ from the final daily file (mid-day snapshot)",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "ACEVECTOR",
+   "detail": "ACEVECTOR is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "AGASTYAEN",
+   "detail": "AGASTYAEN is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "AONESTEELS",
+   "detail": "AONESTEELS is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "BONFIG",
+   "detail": "BONFIG is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "ELEVATE",
+   "detail": "ELEVATE is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "FUSIONCX",
+   "detail": "FUSIONCX is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "GERMAN",
+   "detail": "GERMAN is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "NITYAS",
+   "detail": "NITYAS is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "ORIENTCABL",
+   "detail": "ORIENTCABL is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "SMT",
+   "detail": "SMT is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "SSRETAIL",
+   "detail": "SSRETAIL is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "SWASTIKAIN",
+   "detail": "SWASTIKAIN is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "TONBO",
+   "detail": "TONBO is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "TRIVENIPT",
+   "detail": "TRIVENIPT is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "VNL",
+   "detail": "VNL is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "ZETWERK",
+   "detail": "ZETWERK is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "SFCTECH",
+   "detail": "SFCTECH is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-11-27",
+   "symbol": "BCSSL",
+   "detail": "BCSSL is missing 3 trading day(s): 2026-11-25, 2026-11-26, 2026-11-27",
    "fixable": true
   },
   {
@@ -133,5 +259,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-01T04:44:13Z"
+ "generated_utc": "2026-12-02T12:29:59Z"
 }
