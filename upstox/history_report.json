@@ -1,8 +1,8 @@
 {
- "when": "2026-12-02T12:13:44.145982Z",
+ "when": "2026-12-03T16:13:10.818699Z",
  "range": [
-  "2026-11-25",
-  "2026-12-02"
+  "2026-11-26",
+  "2026-12-03"
  ],
  "stocks_requested": 2622,
  "fetched": 2602,
@@ -31,7 +31,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 12984,
+ "bars": 12987,
  "complete": true,
  "stopped_early": false,
  "years_written": [
