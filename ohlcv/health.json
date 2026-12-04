@@ -1,8 +1,14 @@
 {
  "status": "warn",
- "last_history_date": "2026-12-02",
+ "last_history_date": "2026-12-03",
  "universe": 2592,
  "days": [
+  {
+   "date": "2026-11-11",
+   "history": 2614,
+   "daily": 2609,
+   "state": "ok"
+  },
   {
    "date": "2026-11-12",
    "history": 2614,
@@ -59,48 +65,36 @@
   },
   {
    "date": "2026-11-26",
-   "history": 2612,
+   "history": 2593,
    "daily": 2610,
    "state": "ok"
   },
   {
    "date": "2026-11-27",
-   "history": 2613,
+   "history": 2594,
    "daily": 2611,
    "state": "ok"
   },
   {
    "date": "2026-11-30",
-   "history": 2613,
+   "history": 2594,
    "daily": 2613,
    "state": "ok"
   },
   {
    "date": "2026-12-01",
-   "history": 2613,
+   "history": 2594,
    "daily": 2595,
    "state": "ok"
   },
   {
    "date": "2026-12-02",
-   "history": 2600,
+   "history": 2594,
    "daily": 2613,
    "state": "ok"
-  },
-  {
-   "date": "2026-12-03",
-   "history": 0,
-   "daily": 2599,
-   "state": "history incomplete"
   }
  ],
  "issues": [
-  {
-   "kind": "history_incomplete",
-   "date": "2026-12-03",
-   "detail": "history has 0 of ~2592 stocks; the daily file has 2599",
-   "fixable": true
-  },
   {
    "kind": "hole",
    "date": "2026-10-22",
@@ -114,5 +108,5 @@
  "quarantine_recent": [],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-03T16:37:23Z"
+ "generated_utc": "2026-12-04T09:43:01Z"
 }
