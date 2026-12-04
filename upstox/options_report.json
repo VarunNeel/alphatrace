@@ -1,6 +1,6 @@
 {
- "when_ist": "2026-12-03T18:40",
- "trading_day": "2026-12-02",
+ "when_ist": "2026-12-05T01:08",
+ "trading_day": "2026-12-04",
  "underlyings": {
   "NIFTY": {
    "key": "NSE_INDEX|Nifty 50",
