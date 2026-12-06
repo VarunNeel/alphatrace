@@ -84,7 +84,7 @@
   {
    "date": "2026-12-03",
    "history": 2616,
-   "daily": 2616,
+   "daily": 2615,
    "state": "ok"
   },
   {
@@ -114,5 +114,5 @@
  "quarantine_recent": [],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-05T21:54:41Z"
+ "generated_utc": "2026-12-06T21:53:57Z"
 }
