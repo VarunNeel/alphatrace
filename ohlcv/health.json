@@ -84,13 +84,13 @@
   {
    "date": "2026-12-03",
    "history": 2616,
-   "daily": 2615,
+   "daily": 2616,
    "state": "ok"
   },
   {
    "date": "2026-12-04",
    "history": 784,
-   "daily": 2620,
+   "daily": 2597,
    "state": "history incomplete"
   }
  ],
@@ -98,7 +98,7 @@
   {
    "kind": "history_incomplete",
    "date": "2026-12-04",
-   "detail": "history has 784 of ~2592 stocks; the daily file has 2620",
+   "detail": "history has 784 of ~2592 stocks; the daily file has 2597",
    "fixable": true
   },
   {
@@ -114,5 +114,5 @@
  "quarantine_recent": [],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-06T21:53:57Z"
+ "generated_utc": "2026-12-07T13:31:09Z"
 }
