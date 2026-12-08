@@ -1,1 +1,1 @@
-{"mode":"run","universe":2613,"sources":{"gnews":{"ok":false,"msg":"HTTP Error 429: Too Many Requests"},"yahoo":{"ok":true,"msg":""}},"news":{"ok":594,"fail":2,"empty":4},"fund":{"ok":300,"fail":0},"groups":{"ok":267,"fail":0},"at":1796594720}
+{"mode":"run","universe":2614,"sources":{"gnews":{"ok":true,"msg":""},"yahoo":{"ok":true,"msg":""}},"news":{"ok":587,"fail":0,"empty":13},"fund":{"ok":298,"fail":2},"groups":{"ok":267,"fail":0},"at":1796701607}
