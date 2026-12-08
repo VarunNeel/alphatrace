@@ -1,14 +1,10 @@
 {
- "when_ist": "2026-12-08T05:53",
- "trading_day": "2026-12-07",
+ "when_ist": "2026-12-09T03:45",
+ "trading_day": "2026-12-08",
  "underlyings": {
   "NIFTY": {
    "key": "NSE_INDEX|Nifty 50",
    "expiries": [
-    {
-     "expiry": "2026-12-08",
-     "rows": 268
-    },
     {
      "expiry": "2026-12-15",
      "rows": 236
@@ -16,9 +12,13 @@
     {
      "expiry": "2026-12-22",
      "rows": 236
+    },
+    {
+     "expiry": "2026-12-29",
+     "rows": 370
     }
    ],
-   "rows": 740,
+   "rows": 842,
    "errors": []
   },
   "BANKNIFTY": {
@@ -79,5 +79,5 @@
    "errors": []
   }
  },
- "total_rows": 3526
+ "total_rows": 3628
 }
