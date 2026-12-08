@@ -3,7 +3,9 @@ ABCOTS,,not in NSE's equity list (ETF / fund / bond / other instrument)
 DRAGARWQ,,not in NSE's equity list (ETF / fund / bond / other instrument)
 ELPROINTL,,not in NSE's equity list (ETF / fund / bond / other instrument)
 LAL,,not in NSE's equity list (ETF / fund / bond / other instrument)
+MAHSCOOTER,,not in NSE's equity list (ETF / fund / bond / other instrument)
 NOVARTIND,,not in NSE's equity list (ETF / fund / bond / other instrument)
+ROML,,not in NSE's equity list (ETF / fund / bond / other instrument)
 SHUKRAPHAR,,not in NSE's equity list (ETF / fund / bond / other instrument)
 UMIYA-MRO,,not in NSE's equity list (ETF / fund / bond / other instrument)
 VIRAT,,not in NSE's equity list (ETF / fund / bond / other instrument)
@@ -21,6 +23,7 @@ AUGMONT,INE16W401027,"classified, but no shares/float from any source"
 AURUS,INE142K01011,"classified, but no shares/float from any source"
 AUSTENG,INE759F01012,"classified, but no shares/float from any source"
 AXTEL,INE767C01012,"classified, but no shares/float from any source"
+BAJAJNIV,INE288A01013,"classified, but no shares/float from any source"
 BAJAJST,INE704G01024,"classified, but no shares/float from any source"
 BCSSL,INE0XFY01011,"classified, but no shares/float from any source"
 BEEKAY,INE213D01015,"classified, but no shares/float from any source"
@@ -107,6 +110,7 @@ PRADPME,INE770A01010,"classified, but no shares/float from any source"
 PRANAV,INE0H4201019,"classified, but no shares/float from any source"
 PREMCO,INE001E01012,"classified, but no shares/float from any source"
 PRICOLLTD,INE726V01018,"classified, but no shares/float from any source"
+RAJCC,INE294G01026,"classified, but no shares/float from any source"
 RAMBHAJO,INE1SJO01012,"classified, but no shares/float from any source"
 RENTOMOJO,INE08T701025,"classified, but no shares/float from any source"
 RSDFIN,INE616F01022,"classified, but no shares/float from any source"
@@ -156,4 +160,5 @@ ESFL,INE0ITO01014,"no BSE listing for this ISIN, so no classification"
 FOODLINK,INE0PJD01021,second source found nothing (NSE blocked/empty; Yahoo industry 'Specialty Business Services' not mappable)
 GKWLIMITED,INE528A01020,second source found nothing (NSE blocked/empty; Yahoo industry 'Specialty Business Services' not mappable)
 INFINIUM,INE0MRE01011,"no BSE listing for this ISIN, so no classification"
+MATANGI,INE1DHT01017,"no BSE listing for this ISIN, so no classification"
 OLIL,INE0OPS01011,"no BSE listing for this ISIN, so no classification"
