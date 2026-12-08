@@ -13,7 +13,6 @@ ADP.US,Automatic Data Processing,Industrials,Industrials,Professional Services,H
 ADSK.US,Autodesk,Information Technology,Information Technology,Software,Application Software
 AEE.US,Ameren,Utilities,Utilities,Multi-Utilities,Multi-Utilities
 AEP.US,American Electric Power,Utilities,Utilities,Electric Utilities,Electric Utilities
-AES.US,AES Corporation,Utilities,Utilities,Independent Power and Renewable Electricity Producers,Independent Power Producers & Energy Traders
 AFL.US,Aflac,Financials,Financials,Insurance,Life & Health Insurance
 AIG.US,American International Group,Financials,Financials,Insurance,Multi-line Insurance
 AIZ.US,Assurant,Financials,Financials,Insurance,Multi-line Insurance
@@ -389,6 +388,7 @@ REG.US,Regency Centers,Real Estate,Real Estate,Retail REITs,Retail REITs
 REGN.US,Regeneron Pharmaceuticals,Health Care,Health Care,Biotechnology,Biotechnology
 RF.US,Regions Financial Corporation,Financials,Financials,Banks,Regional Banks
 RJF.US,Raymond James Financial,Financials,Financials,Capital Markets,Investment Banking & Brokerage
+RKT.US,Rocket Companies,Financials,Financials,Financial Services,Commercial & Residential Mortgage Finance
 RL.US,Ralph Lauren Corporation,Consumer Discretionary,Consumer Discretionary,Apparel Accessories & Luxury Goods,Apparel Accessories & Luxury Goods
 RMD.US,ResMed,Health Care,Health Care,Health Care Equipment & Supplies,Health Care Equipment
 ROK.US,Rockwell Automation,Industrials,Industrials,Electrical Equipment,Electrical Components & Equipment
@@ -406,6 +406,7 @@ SJM.US,J.M. Smucker Company (The),Consumer Staples,Consumer Staples,Food Product
 SKYD.US,Skydance,Communication Services,Communication Services,Entertainment,Movies & Entertainment
 SLB.US,Schlumberger,Energy,Energy,Energy Equipment & Services,Oil & Gas Equipment & Services
 SMCI.US,Supermicro,Information Technology,Information Technology,Technology Hardware Storage & Peripherals,Technology Hardware Storage & Peripherals
+SN.US,SharkNinja,Consumer Discretionary,Consumer Discretionary,Household Durables,Household Appliances
 SNA.US,Snap-on,Industrials,Industrials,Machinery,Industrial Machinery & Supplies & Components
 SNDK.US,Sandisk,Information Technology,Information Technology,Technology Hardware Storage & Peripherals,Technology Hardware Storage & Peripherals
 SNPS.US,Synopsys,Information Technology,Information Technology,Software,Application Software
@@ -428,7 +429,6 @@ SYY.US,Sysco,Consumer Staples,Consumer Staples,Consumer Staples Distribution & R
 T.US,AT&T,Communication Services,Communication Services,Diversified Telecommunication Services,Integrated Telecommunication Services
 TDG.US,TransDigm Group,Industrials,Industrials,Aerospace & Defense,Aerospace & Defense
 TDY.US,Teledyne Technologies,Information Technology,Information Technology,Electronic Equipment Instruments & Components,Electronic Equipment & Instruments
-TECH.US,Bio-Techne,Health Care,Health Care,Life Sciences Tools & Services,Life Sciences Tools & Services
 TEL.US,TE Connectivity,Information Technology,Information Technology,Electronic Equipment Instruments & Components,Electronic Manufacturing Services
 TER.US,Teradyne,Information Technology,Information Technology,Semiconductors & Semiconductor Equipment,Semiconductor Materials & Equipment
 TFC.US,Truist Financial,Financials,Financials,Banks,Diversified Banks

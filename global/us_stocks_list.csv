@@ -13,7 +13,6 @@ ADP,Automatic Data Processing,Industrials,Professional Services,Human Resource &
 ADSK,Autodesk,Information Technology,Software,Application Software
 AEE,Ameren,Utilities,Multi-Utilities,Multi-Utilities
 AEP,American Electric Power,Utilities,Electric Utilities,Electric Utilities
-AES,AES Corporation,Utilities,Independent Power and Renewable Electricity Producers,Independent Power Producers & Energy Traders
 AFL,Aflac,Financials,Insurance,Life & Health Insurance
 AIG,American International Group,Financials,Insurance,Multi-line Insurance
 AIZ,Assurant,Financials,Insurance,Multi-line Insurance
@@ -389,6 +388,7 @@ REG,Regency Centers,Real Estate,Retail REITs,Retail REITs
 REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,Biotechnology
 RF,Regions Financial Corporation,Financials,Banks,Regional Banks
 RJF,Raymond James Financial,Financials,Capital Markets,Investment Banking & Brokerage
+RKT,Rocket Companies,Financials,Financial Services,Commercial & Residential Mortgage Finance
 RL,Ralph Lauren Corporation,Consumer Discretionary,Apparel  Accessories & Luxury Goods,Apparel  Accessories & Luxury Goods
 RMD,ResMed,Health Care,Health Care Equipment & Supplies,Health Care Equipment
 ROK,Rockwell Automation,Industrials,Electrical Equipment,Electrical Components & Equipment
@@ -406,6 +406,7 @@ SJM,J.M. Smucker Company (The),Consumer Staples,Food Products,Packaged Foods & M
 SKYD,Skydance,Communication Services,Entertainment,Movies & Entertainment
 SLB,Schlumberger,Energy,Energy Equipment & Services,Oil & Gas Equipment & Services
 SMCI,Supermicro,Information Technology,Technology Hardware  Storage & Peripherals,Technology Hardware  Storage & Peripherals
+SN,SharkNinja,Consumer Discretionary,Household Durables,Household Appliances
 SNA,Snap-on,Industrials,Machinery,Industrial Machinery & Supplies & Components
 SNDK,Sandisk,Information Technology,Technology Hardware  Storage & Peripherals,Technology Hardware  Storage & Peripherals
 SNPS,Synopsys,Information Technology,Software,Application Software
@@ -428,7 +429,6 @@ SYY,Sysco,Consumer Staples,Consumer Staples Distribution & Retail,Food Distribut
 T,AT&T,Communication Services,Diversified Telecommunication Services,Integrated Telecommunication Services
 TDG,TransDigm Group,Industrials,Aerospace & Defense,Aerospace & Defense
 TDY,Teledyne Technologies,Information Technology,Electronic Equipment Instruments & Components,Electronic Equipment & Instruments
-TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,Life Sciences Tools & Services
 TEL,TE Connectivity,Information Technology,Electronic Equipment Instruments & Components,Electronic Manufacturing Services
 TER,Teradyne,Information Technology,Semiconductors & Semiconductor Equipment,Semiconductor Materials & Equipment
 TFC,Truist Financial,Financials,Banks,Diversified Banks
