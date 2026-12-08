@@ -1,11 +1,11 @@
 {
- "when": "2026-12-04T21:45:57.956830Z",
+ "when": "2026-12-08T03:26:46.675703Z",
  "range": [
-  "2026-11-27",
-  "2026-12-04"
+  "2026-12-01",
+  "2026-12-08"
  ],
  "stocks_requested": 2623,
- "fetched": 2603,
+ "fetched": 2602,
  "empty": [
   "ELCIDIN",
   "WILLAMAGOR",
@@ -18,20 +18,21 @@
   "HAMPTON",
   "ICICIPRULI",
   "LAL",
+  "MAHSCOOTER",
   "NOVARTIND",
+  "ROML",
   "SHUKRAPHAR",
   "UMIYA-MRO",
   "VIRAT",
   "GFSTEELS",
   "PARSVNATH",
   "VIVIMEDLAB",
-  "CLCIND",
   "LASA",
   "SELMC",
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 13327,
+ "bars": 12979,
  "complete": true,
  "stopped_early": false,
  "years_written": [
