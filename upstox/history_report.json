@@ -1,11 +1,11 @@
 {
- "when": "2026-12-08T03:26:46.675703Z",
+ "when": "2026-12-09T00:32:48.274788Z",
  "range": [
-  "2026-12-01",
-  "2026-12-08"
+  "2026-12-02",
+  "2026-12-09"
  ],
- "stocks_requested": 2623,
- "fetched": 2602,
+ "stocks_requested": 2626,
+ "fetched": 2605,
  "empty": [
   "ELCIDIN",
   "WILLAMAGOR",
@@ -32,7 +32,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 12979,
+ "bars": 12995,
  "complete": true,
  "stopped_early": false,
  "years_written": [
