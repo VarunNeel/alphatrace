@@ -4,12 +4,6 @@
  "universe": 2596,
  "days": [
   {
-   "date": "2026-11-17",
-   "history": 2615,
-   "daily": 2591,
-   "state": "ok"
-  },
-  {
    "date": "2026-11-18",
    "history": 2616,
    "daily": 2592,
@@ -88,17 +82,29 @@
    "state": "ok"
   },
   {
+   "date": "2026-12-08",
+   "history": 755,
+   "daily": 2617,
+   "state": "history incomplete"
+  },
+  {
    "date": "2026-12-09",
    "history": 2330,
-   "daily": 2574,
+   "daily": 2605,
    "state": "history incomplete"
   }
  ],
  "issues": [
   {
    "kind": "history_incomplete",
+   "date": "2026-12-08",
+   "detail": "history has 755 of ~2596 stocks; the daily file has 2617",
+   "fixable": true
+  },
+  {
+   "kind": "history_incomplete",
    "date": "2026-12-09",
-   "detail": "history has 2330 of ~2596 stocks; the daily file has 2574",
+   "detail": "history has 2330 of ~2596 stocks; the daily file has 2605",
    "fixable": true
   },
   {
@@ -222,6 +228,13 @@
   },
   {
    "kind": "hole",
+   "date": "2026-12-07",
+   "symbol": "AGASTYAEN",
+   "detail": "AGASTYAEN is missing 3 trading day(s): 2026-12-02, 2026-12-03, 2026-12-07",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
    "date": "2026-10-22",
    "symbol": "ELCIDIN",
    "detail": "ELCIDIN is missing 2 trading day(s): 2026-10-14, 2026-10-22",
@@ -246,5 +259,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-09T16:48:36Z"
+ "generated_utc": "2026-12-10T07:39:30Z"
 }
