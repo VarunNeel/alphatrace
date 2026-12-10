@@ -164,3 +164,4 @@ MATANGI,INE1DHT01017,"no BSE listing for this ISIN, so no classification"
 MONOMARK,INE1WHW01011,"no BSE listing for this ISIN, so no classification"
 OLIL,INE0OPS01011,"no BSE listing for this ISIN, so no classification"
 SWARA,INE1CDT01026,"no BSE listing for this ISIN, so no classification"
+SKCIL,INE260E01014,ComHeader failed: https://api.bseindia.com/BseIndiaAPI/api/ComHeader/w?quotetype=EQ&scripcode=5309
