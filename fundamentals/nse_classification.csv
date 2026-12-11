@@ -31,6 +31,7 @@ DANGEE,Dangee Dums Limited,INE688Y01022,EQ,Consumer Discretionary,Consumer Servi
 DPSCLTD,DPSC Limited,INE360C01024,BE,Utilities,Power,Power,Integrated Power Utilities,override
 EIFFL,Euro India Fresh Foods Limited,INE546V01010,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
 ELGIRUBCO,Elgi Rubber Company Limited,INE819L01012,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,kept:yahoo:Auto Parts (matches 83% of 95 BSE-classified stocks)
+ENCUBE,Encube Ethicals Limited,INE302V01026,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,kept:yahoo:Drug Manufacturers - Specialty & Generic (matches 97% of 96 BSE-classified stocks)
 FOCUS,Focus Lighting and Fixtures Limited,INE593W01028,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances,override
 GANGAFORGE,Ganga Forging Limited,INE691Z01023,EQ,Industrials,Capital Goods,Industrial Products,Castings & Forgings,override
 GEEKAYWIRE,Geekay Wires Limited,INE669X01032,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
@@ -1047,7 +1048,6 @@ HINDCOPPER,Hindustan Copper Limited,INE531E01026,EQ,Commodities,Metals & Mining,
 HINDOILEXP,Hindustan Oil Exploration Company Limited,INE345A01011,EQ,Energy,Oil Gas & Consumable Fuels,Oil,Oil Exploration & Production,bse:ComHeader
 HINDPETRO,Hindustan Petroleum Corporation Limited,INE094A01015,EQ,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Refineries & Marketing,bse:ComHeader
 HINDUNILVR,Hindustan Unilever Limited,INE030A01027,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Diversified FMCG,Diversified FMCG,bse:ComHeader
-HINDWAREAP,Hindware Home Innovation Limited,INE05AN01011,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Sanitary Ware,bse:ComHeader
 HINDZINC,Hindustan Zinc Limited,INE267A01025,EQ,Commodities,Metals & Mining,Non - Ferrous Metals,Zinc,bse:ComHeader
 HIRECT,Hirect Limited,INE835D01023,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,bse:ComHeader
 HISARMETAL,Hisar Metal Industries Limited,INE598C01011,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,bse:ComHeader
@@ -2603,7 +2603,8 @@ ZUARI,Zuari Agro Chemicals Limited,INE840M01016,EQ,Commodities,Chemicals,Fertili
 ZUARIIND,ZUARI INDUSTRIES LIMITED,INE217A01012,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,bse:ComHeader
 ZYDUSLIFE,Zydus Lifesciences Limited,INE010B01027,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,bse:ComHeader
-ENCUBE,Encube Ethicals Limited,INE302V01026,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,yahoo:Drug Manufacturers - Specialty & Generic (matches 97% of 96 BSE-classified stocks)
+INTEGRIS,Integris Medtech Limited,INE05GT01023,EQ,Healthcare,Healthcare,Healthcare Equipment & Supplies,Medical Equipment & Supplies,yahoo:Medical Devices (matches 75% of 4 BSE-classified stocks)
+TRAVELPLUS,Travelstack Tech Limited,INE077301021,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services,yahoo:Travel Services (matches 100% of 6 BSE-classified stocks)
 GFSTEELS,,,BE,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 ICICIPRULI,,,EQ,Financial Services,Financial Services,Insurance,Life Insurance,override
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
