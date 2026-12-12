@@ -1,16 +1,15 @@
 {
- "when": "2026-12-11T07:06:46.749207Z",
+ "when": "2026-12-12T07:00:11.094081Z",
  "range": [
-  "2026-12-04",
-  "2026-12-11"
+  "2026-12-05",
+  "2026-12-12"
  ],
- "stocks_requested": 2630,
- "fetched": 2607,
+ "stocks_requested": 2634,
+ "fetched": 2615,
  "empty": [
   "ELCIDIN",
   "WILLAMAGOR",
-  "KALYANI",
-  "SKCIL"
+  "KALYANI"
  ],
  "no_upstox_key": [
   "ABCOTS",
@@ -28,13 +27,10 @@
   "VIRAT",
   "GFSTEELS",
   "PARSVNATH",
-  "VIVIMEDLAB",
-  "LASA",
-  "SELMC",
-  "UNIVAFOODS"
+  "VIVIMEDLAB"
  ],
  "errors": [],
- "bars": 12999,
+ "bars": 13013,
  "complete": true,
  "stopped_early": false,
  "years_written": [
