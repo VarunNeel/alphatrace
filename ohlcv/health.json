@@ -1,14 +1,8 @@
 {
  "status": "warn",
- "last_history_date": "2026-12-10",
- "universe": 2598,
+ "last_history_date": "2026-12-11",
+ "universe": 2599,
  "days": [
-  {
-   "date": "2026-11-19",
-   "history": 2614,
-   "daily": 2609,
-   "state": "ok"
-  },
   {
    "date": "2026-11-20",
    "history": 2614,
@@ -83,35 +77,28 @@
   },
   {
    "date": "2026-12-09",
-   "history": 764,
+   "history": 2618,
    "daily": 2618,
-   "state": "history incomplete"
+   "state": "ok"
   },
   {
    "date": "2026-12-10",
-   "history": 2597,
-   "daily": 2605,
+   "history": 2618,
+   "daily": 2599,
+   "state": "ok"
+  },
+  {
+   "date": "2026-12-11",
+   "history": 2598,
+   "daily": 2608,
    "state": "history is a snapshot"
   }
  ],
  "issues": [
   {
-   "kind": "history_incomplete",
-   "date": "2026-12-09",
-   "detail": "history has 764 of ~2598 stocks; the daily file has 2618",
-   "fixable": true
-  },
-  {
    "kind": "history_stale",
-   "date": "2026-12-10",
-   "detail": "1376 of 2597 closes differ from the final daily file (mid-day snapshot)",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-02",
-   "symbol": "AGASTYAEN",
-   "detail": "AGASTYAEN is missing 1 trading day(s): 2026-12-02",
+   "date": "2026-12-11",
+   "detail": "901 of 2598 closes differ from the final daily file (mid-day snapshot)",
    "fixable": true
   },
   {
@@ -120,6 +107,13 @@
    "symbol": "ELCIDIN",
    "detail": "ELCIDIN is missing 2 trading day(s): 2026-10-14, 2026-10-22",
    "fixable": false
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-02",
+   "symbol": "AGASTYAEN",
+   "detail": "AGASTYAEN is missing 1 trading day(s): 2026-12-02",
+   "fixable": true
   },
   {
    "kind": "hole",
@@ -145,6 +139,13 @@
   {
    "kind": "hole",
    "date": "2026-12-02",
+   "symbol": "AONESTEELS",
+   "detail": "AONESTEELS is missing 1 trading day(s): 2026-12-02",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-02",
    "symbol": "ACEVECTOR",
    "detail": "ACEVECTOR is missing 1 trading day(s): 2026-12-02",
    "fixable": true
@@ -154,6 +155,13 @@
    "date": "2026-12-02",
    "symbol": "GERMAN",
    "detail": "GERMAN is missing 1 trading day(s): 2026-12-02",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-02",
+   "symbol": "ORIENTCABL",
+   "detail": "ORIENTCABL is missing 1 trading day(s): 2026-12-02",
    "fixable": true
   },
   {
@@ -180,34 +188,6 @@
   {
    "kind": "hole",
    "date": "2026-12-02",
-   "symbol": "TONBO",
-   "detail": "TONBO is missing 1 trading day(s): 2026-12-02",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-02",
-   "symbol": "BCSSL",
-   "detail": "BCSSL is missing 1 trading day(s): 2026-12-02",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-02",
-   "symbol": "AONESTEELS",
-   "detail": "AONESTEELS is missing 1 trading day(s): 2026-12-02",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-02",
-   "symbol": "ORIENTCABL",
-   "detail": "ORIENTCABL is missing 1 trading day(s): 2026-12-02",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-02",
    "symbol": "FUSIONCX",
    "detail": "FUSIONCX is missing 1 trading day(s): 2026-12-02",
    "fixable": true
@@ -229,6 +209,13 @@
   {
    "kind": "hole",
    "date": "2026-12-02",
+   "symbol": "TONBO",
+   "detail": "TONBO is missing 1 trading day(s): 2026-12-02",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-02",
    "symbol": "ZETWERK",
    "detail": "ZETWERK is missing 1 trading day(s): 2026-12-02",
    "fixable": true
@@ -239,10 +226,17 @@
    "symbol": "SFCTECH",
    "detail": "SFCTECH is missing 1 trading day(s): 2026-12-02",
    "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-02",
+   "symbol": "BCSSL",
+   "detail": "BCSSL is missing 1 trading day(s): 2026-12-02",
+   "fixable": true
   }
  ],
  "unfixable_holes": 2,
- "quarantine_total": 53,
+ "quarantine_total": 54,
  "quarantine_recent": [
   [
    "2026-12-03",
@@ -255,9 +249,15 @@
    "SPAL",
    "1-day move -80% (possible unadjusted split/bonus)",
    "199.53"
+  ],
+  [
+   "2026-12-11",
+   "TIERAMET",
+   "zero/negative/empty price",
+   "285.3"
   ]
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-11T07:09:24Z"
+ "generated_utc": "2026-12-12T07:05:56Z"
 }
