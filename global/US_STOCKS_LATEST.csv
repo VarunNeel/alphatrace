@@ -63,6 +63,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-07,47.68,47.68,49.38,47.45,48.73,5300300,BKR.US,Baker Hughes,US Stocks,United States
 2026-12-07,1128.3,1134.03,1143.3,1125.85,1135.0,570500,BLK.US,BlackRock,US Stocks,United States
 2026-12-07,64.69,64.69,65.54,64.32,65.43,10863300,BMY.US,Bristol Myers Squibb,US Stocks,United States
+2026-12-07,143.59,143.59,146.28,143.0,145.59,3752000,BNY.US,BNY Mellon,US Stocks,United States
 2026-12-07,185.7122,186.75,188.57,183.69,183.69,1149200,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-07,576.28,576.28,587.87,575.1,585.79,3529100,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-07,75.65,75.65,77.33,75.53,77.0,1872300,BRO.US,Brown & Brown,US Stocks,United States
@@ -565,6 +566,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-08,48.16,48.16,48.31,47.35,47.97,4447000,BKR.US,Baker Hughes,US Stocks,United States
 2026-12-08,1135.08,1135.08,1136.52,1112.38,1129.6801,590900,BLK.US,BlackRock,US Stocks,United States
 2026-12-08,62.08,62.08,64.77,61.81,64.51,14298300,BMY.US,Bristol Myers Squibb,US Stocks,United States
+2026-12-08,147.08,147.08,147.12,143.23,144.09,2658500,BNY.US,BNY Mellon,US Stocks,United States
 2026-12-08,195.4478,196.54,197.6,188.32,188.88,1689000,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-08,577.37,577.37,578.5,573.8,576.5,2784300,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-08,76.0,76.0,76.26,75.05,75.92,1737100,BRO.US,Brown & Brown,US Stocks,United States
@@ -1067,6 +1069,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-09,48.72,48.72,49.54,47.95,48.4,6204000,BKR.US,Baker Hughes,US Stocks,United States
 2026-12-09,1139.51,1139.51,1151.3,1124.2,1131.91,575800,BLK.US,BlackRock,US Stocks,United States
 2026-12-09,62.35,62.35,63.33,61.77,62.23,12304700,BMY.US,Bristol Myers Squibb,US Stocks,United States
+2026-12-09,142.43,142.43,147.87,141.39,145.9,3681800,BNY.US,BNY Mellon,US Stocks,United States
 2026-12-09,195.06,196.15,197.53,194.13,197.53,1789600,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-09,571.49,571.49,577.92,568.2,576.0,3582100,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-09,74.8,74.8,76.67,74.72,76.39,1874100,BRO.US,Brown & Brown,US Stocks,United States
@@ -1569,6 +1572,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-10,46.72,46.72,48.33,46.53,48.02,8891600,BKR.US,Baker Hughes,US Stocks,United States
 2026-12-10,1091.0601,1091.0601,1142.89,1089.34,1123.35,640000,BLK.US,BlackRock,US Stocks,United States
 2026-12-10,61.0,61.0,62.36,60.73,61.66,11932700,BMY.US,Bristol Myers Squibb,US Stocks,United States
+2026-12-10,139.85,139.85,144.46,139.58,140.9,3152100,BNY.US,BNY Mellon,US Stocks,United States
 2026-12-10,194.54,194.54,196.04,193.0,193.71,2358600,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-10,563.55,563.55,572.55,561.71,568.62,4908500,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-10,73.75,73.75,74.63,72.89,74.46,2233500,BRO.US,Brown & Brown,US Stocks,United States
@@ -2071,6 +2075,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-11,46.39,46.39,46.91,45.38,45.95,12191300,BKR.US,Baker Hughes,US Stocks,United States
 2026-12-11,1087.12,1087.12,1103.99,1083.17,1086.14,701000,BLK.US,BlackRock,US Stocks,United States
 2026-12-11,59.9,59.9,61.57,59.69,60.94,14958300,BMY.US,Bristol Myers Squibb,US Stocks,United States
+2026-12-11,138.22,138.22,140.16,137.95,138.39,3727900,BNY.US,BNY Mellon,US Stocks,United States
 2026-12-11,196.97,196.97,199.9,193.32,193.32,1676300,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-11,560.72,560.72,565.14,559.62,562.67,4711700,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-11,73.1,73.1,74.5,73.09,73.99,2537200,BRO.US,Brown & Brown,US Stocks,United States
