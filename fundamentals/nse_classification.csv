@@ -71,7 +71,6 @@ MASKINVEST,Mask Investments Limited,INE885F01015,EQ,Financial Services,Financial
 MBAPL,Madhya Bharat Agro Products Limited,INE900L01028,EQ,Commodities,Chemicals,Fertilizers & Agrochemicals,Fertilizers,override
 MCL,M TEK COPPER LIMITED,INE813V01022,EQ,Commodities,Metals & Mining,Non - Ferrous Metals,Copper,kept:yahoo:Copper (matches 67% of 3 BSE-classified stocks)
 MITCON,MITCON Consultancy & Engineering Services Limited,INE828O01033,EQ,Industrials,Construction,Construction,Civil Construction,kept:yahoo:Engineering & Construction (matches 69% of 95 BSE-classified stocks)
-MITTAL,Mittal Life Style Limited,INE997Y01027,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,kept:yahoo:Textile Manufacturing (matches 82% of 108 BSE-classified stocks)
 MMP,MMP Industries Limited,INE511Y01018,EQ,Commodities,Metals & Mining,Non - Ferrous Metals,Aluminium,kept:yahoo:Aluminum (matches 75% of 8 BSE-classified stocks)
 MOKSH,Moksh Ornaments Limited,INE514Y01020,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,kept:yahoo:Luxury Goods (matches 97% of 30 BSE-classified stocks)
 NBIFIN,N. B. I. Industrial Finance Company Limited,INE365I01020,EQ,Financial Services,Financial Services,Finance,Investment Company,override
@@ -980,6 +979,7 @@ GUJAPOLLO,Gujarat Apollo Industries Limited,INE826C01016,EQ,Industrials,Capital 
 GUJENERGY,GUJARAT ENERGY LIMITED,INE844O01030,EQ,Energy,Oil Gas & Consumable Fuels,Gas,LPG/CNG/PNG/LNG Supplier,bse:ComHeader
 GUJRAFFIA,Gujarat Raffia Industries Limited,INE610B01024,EQ,Industrials,Capital Goods,Industrial Products,Packaging,bse:ComHeader
 GUJTHEM,Gujarat Themis Biosyn Limited,INE942C01045,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
+GUJVICTORY,Gujarat Victory Forgings Limited,INE2CH301028,EQ,Industrials,Capital Goods,Industrial Products,Aluminium Copper & Zinc Products,bse:ComHeader
 GULFOILLUB,Gulf Oil Lubricants India Limited,INE635Q01029,EQ,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants,bse:ComHeader
 GULFPETRO,GP Petroleums Limited,INE586G01017,BE,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants,bse:ComHeader
 GULPOLY,Gulshan Polyols Limited,INE255D01024,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products,bse:ComHeader
@@ -1497,6 +1497,7 @@ MEDICO,Medico Remedies Limited,INE630Y01024,EQ,Healthcare,Healthcare,Pharmaceuti
 MEDPLUS,Medplus Health Services Limited,INE804L01022,EQ,Consumer Discretionary,Consumer Services,Retailing,Pharmacy Retail,bse:ComHeader
 MEESHO,Meesho Limited,INE0VDM01015,EQ,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce,bse:ComHeader
 MEGASTAR,Megastar Foods Limited,INE00EM01016,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Other Food Products,bse:ComHeader
+MEHTAHITEC,Mehta Hitech Industries Limited,INE1FZX01016,BE,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,bse:ComHeader
 MEIL,Mangal Electrical Industries Limited,INE0PKD01011,EQ,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment,bse:ComHeader
 MELSTAR,Melstar Information Technologies Limited,INE817A01050,BE,Information Technology,Information Technology,IT - Services,IT Enabled Services,bse:ComHeader
 MENNPIS,Menon Pistons Limited,INE650G01029,BE,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,bse:ComHeader
@@ -1516,6 +1517,7 @@ MICEL,MIC Electronics Limited,INE287C01037,BE,Industrials,Capital Goods,Industri
 MIDHANI,Mishra Dhatu Nigam Limited,INE099Z01011,EQ,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense,bse:ComHeader
 MIDWESTLTD,Midwest Limited,INE0XAD01024,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Granites & Marbles,bse:ComHeader
 MIIL,Meghna Infracon Infrastructure Limited,INE898Q01015,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,bse:ComHeader
+MILEGEARS,Milestone Gears Limited,INE1V5E01021,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,bse:ComHeader
 MILKYMIST,Milky Mist Dairy Food Limited,INE00IT01020,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Dairy Products,bse:ComHeader
 MINALIND,Minal Industries Limited,INE097E01028,BE,Services,Services,Commercial Services & Supplies,Trading & Distributors,bse:ComHeader
 MINDACORP,Minda Corporation Limited,INE842C01021,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,bse:ComHeader
@@ -2298,6 +2300,7 @@ TAKE,TAKE Limited,INE142I01023,EQ,Healthcare,Healthcare,Healthcare Services,Heal
 TALBROAUTO,Talbros Automotive Components Limited,INE187D01029,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,bse:ComHeader
 TAMBOLIIN,Tamboli Industries Limited,INE864J01012,BE,Financial Services,Financial Services,Finance,Holding Company,bse:ComHeader
 TANAA,Taneja Aerospace & Aviation Limited,INE692C01020,EQ,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense,bse:ComHeader
+TANFACIND,Tanfac Industries Limited,INE639B01023,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals,bse:ComHeader
 TANLA,Tanla Platforms Limited,INE483C01032,EQ,Information Technology,Information Technology,IT - Software,Software Products,bse:ComHeader
 TARAPUR,Tarapur Transformers Limited,INE747K01017,EQ,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment,bse:ComHeader
 TARC,TARC Limited,INE0EK901012,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,bse:ComHeader
