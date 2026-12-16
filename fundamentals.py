@@ -152,11 +152,16 @@ def latest_prices(eod):
 def yahoo_info(sym, cache_dir, delay, yf):
     """-> {'name','shares','float'} from Yahoo (cached), or None."""
     cf = os.path.join(cache_dir, re.sub(r"[^A-Za-z0-9_.-]", "_", sym) + ".json")
-    if os.path.exists(cf):
+    old = None
+    if os.path.exists(cf):   # v3: cached replies expire after --float-ttl-days (default 6), so share and float changes are picked up every week
         try:
-            res = json.load(open(cf, encoding="utf-8")) or None
-            if res is None or "ys" in res: return res   # replies cached before v2 carry no Yahoo sector / industry — fetched again below
-        except Exception: pass
+            old = json.load(open(cf, encoding="utf-8")) or None
+            fresh = old is not None and YTTL > 0 and time.time() - float(old.get("at", 0) or 0) < YTTL * 86400
+            if old is not None and old.get("none"):
+                if fresh or YTTL <= 0: return None
+                old = None
+            elif old is not None and "ys" in old and (fresh or YTTL <= 0): return old
+        except Exception: old = None
     res = None
     for attempt in range(2):
         try:
@@ -170,7 +175,10 @@ def yahoo_info(sym, cache_dir, delay, yf):
         except Exception as e:  # noqa
             if "429" in str(e) or "Too Many" in str(e): time.sleep(8 * (attempt + 1))
             else: break
-    json.dump(res, open(cf, "w", encoding="utf-8")); time.sleep(delay)
+    if res: res["at"] = time.time(); json.dump(res, open(cf, "w", encoding="utf-8"))
+    elif old: res = old   # Yahoo said nothing this time: keep the last good reply (tried again next run)
+    else: json.dump({"none": 1, "at": time.time()}, open(cf, "w", encoding="utf-8"))
+    time.sleep(delay)
     return res
 
 
@@ -390,13 +398,47 @@ def build(a, stocks, nse, bse, px, getj, yf):
     def w(name, head, rows):
         with open(os.path.join(out, name), "w", newline="", encoding="utf-8") as fh:
             cw = csv.writer(fh); cw.writerow(head); cw.writerows(rows)
-    w("nse_classification.csv", CLS_HEAD, cls); w("STOCKS_FLOAT.csv", FLT_HEAD, flt); w("universe.csv", ["SYMBOL", "SERIES"], universe); w("unmatched.csv", ["Symbol", "ISIN", "Reason"], unmatched)
+    w("nse_classification.csv", CLS_HEAD, cls); w("STOCKS_FLOAT.csv", FLT_HEAD, flt)
+    try: update_float_history(out, flt)
+    except Exception as e: print("float history not updated:", e)
+    w("universe.csv", ["SYMBOL", "SERIES"], universe); w("unmatched.csv", ["Symbol", "ISIN", "Reason"], unmatched)
     print("done: %d classified, %d with shares/float (yahoo %d, bse estimate %d, none %d), %d left out (unmatched.csv) -> %s" %
           (len(cls), len(flt), src["yahoo"], src["bse"], src["none"], len(unmatched), os.path.abspath(out)))
     return cls, flt, universe, unmatched
 
 
+YTTL = 6
+
+
+def update_float_history(out, flt):
+    """fundamentals/float_history.csv: one row per stock per CHANGE of shares outstanding or float shares (more than 0.5%),
+    dated the day this job saw it. The app weighs each index day with the float in force that day."""
+    p = os.path.join(out, "float_history.csv"); day = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 19800))
+    rows, last = [], {}
+    if os.path.exists(p):
+        with open(p, newline="", encoding="utf-8") as fh:
+            for r in list(csv.reader(fh))[1:]:
+                if len(r) >= 4 and r[0].strip(): rows.append(r[:5] + [""] * (5 - len(r[:5])))
+    for r in sorted(rows, key=lambda r: (r[0], r[1])): last[r[0].strip().upper()] = (num(r[2]), num(r[3]))
+    def ch(a, b): return (bool(a) != bool(b)) or (bool(a) and bool(b) and abs(a / b - 1) > 0.005)
+    n = 0
+    for r in flt:
+        if len(r) < 4 or not r[0]: continue
+        sym, so, ff = r[0].strip().upper(), num(r[2]), num(r[3])
+        if not so and not ff: continue
+        l = last.get(sym)
+        if l is None or ch(so, l[0]) or ch(ff, l[1]):
+            rows = [x for x in rows if not (x[0].strip().upper() == sym and x[1] == day)]
+            rows.append([sym, day, int(round(so)) if so else "", int(round(ff)) if ff else "", "job"]); last[sym] = (so, ff); n += 1
+    rows.sort(key=lambda r: (r[0], r[1]))
+    with open(p, "w", newline="", encoding="utf-8") as fh:
+        cw = csv.writer(fh); cw.writerow(["Symbol", "Date", "Shares Outstanding", "Float Shares", "Source"]); cw.writerows(rows)
+    print("float history: %d changes recorded today (%d rows in all)" % (n, len(rows)))
+
+
 def cmd_run(a):
+    global YTTL
+    YTTL = a.float_ttl_days
     os.makedirs(a.out, exist_ok=True)
     stocks = read_stocks(a.stocks, a.series); print("1/4 stocks.csv: %d symbols (series %s)" % (len(stocks), a.series))
     if not stocks: print("No EQ/BE symbols found in %s" % a.stocks); return 1
@@ -427,6 +469,7 @@ def make_parser():
     ru.add_argument("--series", default="EQ,BE"); ru.add_argument("--limit", type=int, default=0)
     ru.add_argument("--delay", type=float, default=0.3, help="seconds between BSE calls"); ru.add_argument("--ydelay", type=float, default=0.25, help="seconds between Yahoo calls")
     ru.add_argument("--float-source", choices=["auto", "yahoo", "bse"], default="auto")
+    ru.add_argument("--float-ttl-days", type=float, default=6, help="re-ask Yahoo for shares/float when its cached reply is older than this (0 = never)")
     ru.add_argument("--second-source", choices=["auto", "nse", "yahoo", "off"], default="auto", help="classify stocks BSE does not list: NSE industryInfo first, then Yahoo industry learned from the BSE-classified stocks")
     ru.add_argument("--min-share", type=float, default=0.6, help="a Yahoo industry must map to one BSE group for at least this share of the stocks already classified")
     ru.add_argument("--nse-delay", type=float, default=0.6)
