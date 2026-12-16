@@ -9,6 +9,7 @@ MITTAL,,not in NSE's equity list (ETF / fund / bond / other instrument)
 NOVARTIND,,not in NSE's equity list (ETF / fund / bond / other instrument)
 ROML,,not in NSE's equity list (ETF / fund / bond / other instrument)
 SHUKRAPHAR,,not in NSE's equity list (ETF / fund / bond / other instrument)
+TAJGVK,,not in NSE's equity list (ETF / fund / bond / other instrument)
 UMIYA-MRO,,not in NSE's equity list (ETF / fund / bond / other instrument)
 VIRAT,,not in NSE's equity list (ETF / fund / bond / other instrument)
 AARNAV,INE750R01016,"classified, but no shares/float from any source"
@@ -45,6 +46,7 @@ KARAMTARA,INE590T01012,"classified, but no shares/float from any source"
 KHAZANCHI,INE0OWC01011,"classified, but no shares/float from any source"
 KIRANVYPAR,INE555P01013,"classified, but no shares/float from any source"
 KLBRENG-B,INE338F01015,"classified, but no shares/float from any source"
+KRISHNAGVK,INE586B01026,"classified, but no shares/float from any source"
 LAKSHMIMIL,INE938C01019,"classified, but no shares/float from any source"
 MAHACOAL,INE03K401026,"classified, but no shares/float from any source"
 MANIKA,INE0KWF01020,"classified, but no shares/float from any source"
@@ -85,4 +87,6 @@ VEEFIN,INE0Q0M01015,"classified, but no shares/float from any source"
 VEEGALAND,INE1JTV01015,"classified, but no shares/float from any source"
 VERITASFIN,INE448U01011,"classified, but no shares/float from any source"
 ZODIAC,INE761Y01019,"classified, but no shares/float from any source"
+FIBE,INE563X01029,"no BSE listing for this ISIN, so no classification"
 GKWLIMITED,INE528A01020,second source found nothing (NSE blocked/empty; Yahoo industry 'Specialty Business Services' not mappable)
+LALBABA,INE1EEP01028,"no BSE listing for this ISIN, so no classification"

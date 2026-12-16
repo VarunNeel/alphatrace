@@ -77,6 +77,7 @@ NDGL,Naga Dhunseri Group Limited,INE756C01015,EQ,Financial Services,Financial Se
 NIRAJISPAT,Niraj Ispat Industries Limited,INE326T01011,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,kept:yahoo:Apparel Manufacturing (matches 77% of 26 BSE-classified stocks)
 NITIRAJ,Nitiraj Engineers Limited,INE439T01012,EQ,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment,override
 NRL,Nupur Recyclers Limited,INE0JM501013,BE,Utilities,Utilities,Other Utilities,Waste Management,kept:yahoo:Waste Management (matches 67% of 3 BSE-classified stocks)
+OLIL,Oneclick Logistics India Limited,INE0OPS01011,EQ,Services,Services,Transport Services,Logistics Solution Provider,kept:yahoo:Integrated Freight & Logistics (matches 93% of 30 BSE-classified stocks)
 OSWALSEEDS,ShreeOswal Seeds And Chemicals Limited,INE00IK01029,EQ,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals,override
 PANACHE,Panache Digilife Limited,INE895W01019,BE,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments,override
 PANSARI,Pansari Developers Limited,INE697V01011,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,kept:yahoo:Real Estate - Development (matches 92% of 63 BSE-classified stocks)
@@ -1343,6 +1344,7 @@ KRBL,KRBL Limited,INE001B01026,EQ,Fast Moving Consumer Goods,Fast Moving Consume
 KREBSBIO,Krebs Biochemicals and Industries Limited,INE268B01013,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 KRIDHANINF,Kridhan Infra Limited,INE524L01026,EQ,Industrials,Construction,Construction,Civil Construction,bse:ComHeader
 KRISHIVAL,Krishival Foods Limited,INE0GGO01015,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Other Food Products,bse:ComHeader
+KRISHNAGVK,KRISHNA GVK LUXURY HOTELS LIMITED,INE586B01026,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts,bse:ComHeader
 KRITI,Kriti Industries (India) Limited,INE479D01038,EQ,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial,bse:ComHeader
 KRITINUT,Kriti Nutrients Limited,INE798K01010,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Edible Oil,bse:ComHeader
 KRN,KRN Heat Exchanger and Refrigeration Limited,INE0Q3J01015,EQ,Industrials,Capital Goods,Industrial Products,Other Industrial Products,bse:ComHeader
@@ -2297,7 +2299,6 @@ SYRMA,Syrma SGS Technology Limited,INE0DYJ01015,EQ,Industrials,Capital Goods,Ind
 SYSTMTXC,Systematix Corporate Services Limited,INE356B01024,BE,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,bse:ComHeader
 TAALTECH,Taal Tech Limited,INE524T01029,EQ,Services,Services,Transport Services,Airline,bse:ComHeader
 TAINWALCHM,Tainwala Chemical and Plastic (I) Limited,INE123C01018,EQ,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial,bse:ComHeader
-TAJGVK,Taj GVK Hotels & Resorts Limited,INE586B01026,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts,bse:ComHeader
 TAKE,TAKE Limited,INE142I01023,EQ,Healthcare,Healthcare,Healthcare Services,Healthcare Research Analytics & Technology,bse:ComHeader
 TALBROAUTO,Talbros Automotive Components Limited,INE187D01029,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,bse:ComHeader
 TAMBOLIIN,Tamboli Industries Limited,INE864J01012,BE,Financial Services,Financial Services,Finance,Holding Company,bse:ComHeader
@@ -2621,7 +2622,6 @@ ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast
 BANKA,Banka BioLoo Limited,INE862Y01015,EQ,Utilities,Utilities,Unclassified,Unclassified,"yahoo:Pollution & Treatment Controls (sector only, 100% of 2)"
 ESFL,Essen Speciality Films Limited,INE0ITO01014,EQ,Consumer Discretionary,Consumer Durables,Unclassified,Unclassified,"yahoo:Furnishings Fixtures & Appliances (sector only, 100% of 35)"
 INFINIUM,Infinium Pharmachem Limited,INE0MRE01011,EQ,Commodities,Chemicals,Unclassified,Unclassified,"yahoo:Chemicals (sector only, 83% of 48)"
-OLIL,Oneclick Logistics India Limited,INE0OPS01011,EQ,Services,Services,Transport Services,Logistics Solution Provider,yahoo:Integrated Freight & Logistics (matches 93% of 30 BSE-classified stocks)
 GFSTEELS,,,BE,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 ICICIPRULI,,,EQ,Financial Services,Financial Services,Insurance,Life Insurance,override
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
