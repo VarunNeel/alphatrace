@@ -1,7 +1,7 @@
 name: Fundamentals (classification + float)
 on:
   schedule:
-    - cron: "0 2 1 * *"        # 07:30 IST on the 1st of every month
+    - cron: "0 2 * * 1"        # 07:30 IST every Monday (weekly: share and float changes are recorded in float_history.csv)
   workflow_dispatch: {}
 permissions:
   contents: write
