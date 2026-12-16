@@ -62,7 +62,6 @@ LAXMICOT,Laxmi Cotspin Limited,INE801V01019,EQ,Consumer Discretionary,Textiles,T
 LEMERITE,Le Merite Exports Limited,INE0G1L01025,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,kept:yahoo:Textile Manufacturing (matches 82% of 108 BSE-classified stocks)
 LEXUS,Lexus Granito (India) Limited,INE500X01013,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Ceramics,override
 LFIC,Lakshmi Finance & Industrial Corporation Limited,INE850E01012,EQ,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC),override
-LGHL,Laxmi Goldorna House Limited,INE258Y01016,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,kept:yahoo:Luxury Goods (matches 97% of 30 BSE-classified stocks)
 LIBAS,Libas Consumer Products Limited,INE908V01012,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,kept:yahoo:Apparel Manufacturing (matches 77% of 26 BSE-classified stocks)
 MACPOWER,Macpower CNC Machines Limited,INE155Z01011,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
 MAHESHWARI,Maheshwari Logistics Limited,INE263W01010,EQ,Services,Services,Transport Services,Logistics Solution Provider,kept:yahoo:Integrated Freight & Logistics (matches 93% of 27 BSE-classified stocks)
@@ -288,6 +287,7 @@ ARCHIDPLY,Archidply Industries Limited,INE877I01016,EQ,Consumer Discretionary,Co
 ARCHIES,Archies Limited,INE731A01020,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Leisure Products,bse:ComHeader
 ARCIL,Asset Reconstruction Company (India) Limited,INE148G01016,EQ,Financial Services,Financial Services,Finance,Other Financial Services,bse:ComHeader
 ARCL,ARCL Organics Limited,INE372M01010,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals,bse:ComHeader
+ARCOTECH,Arcotech Limited,INE574I01035,BE,Commodities,Metals & Mining,Non - Ferrous Metals,Copper,bse:ComHeader
 ARDEE,Ardee Industries Limited,INE0XNF01022,EQ,Commodities,Metals & Mining,Diversified Metals,Diversified Metals,bse:ComHeader
 ARE&M,Amara Raja Energy & Mobility Limited,INE885A01032,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,bse:ComHeader
 ARENTERP,Rajdarshan Industries Limited,INE610C01014,EQ,Commodities,Metals & Mining,Metals & Minerals Trading,Trading - Minerals,bse:ComHeader
@@ -1108,6 +1108,7 @@ IMAGICAA,Imagicaaworld Entertainment Limited,INE172N01012,EQ,Consumer Discretion
 IMFA,Indian Metals & Ferro Alloys Limited,INE919H01018,EQ,Commodities,Metals & Mining,Ferrous Metals,Ferro & Silica Manganese,bse:ComHeader
 IMPAL,India Motor Parts and Accessories Limited,INE547E01014,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Trading - Auto Components,bse:ComHeader
 INA,Insolation Energy Limited,INE0LGX01024,EQ,Utilities,Power,Power,Power Generation,bse:ComHeader
+INCRDFIN,InCred Holdings Limited,INE732W01014,EQ,Financial Services,Financial Services,Finance,Holding Company,bse:ComHeader
 INCREDIBLE,INCREDIBLE INDUSTRIES LIMITED,INE452L01012,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,bse:ComHeader
 INDBANK,Indbank Merchant Banking Services Limited,INE841B01017,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,bse:ComHeader
 INDGN,Indegene Limited,INE065X01017,EQ,Healthcare,Healthcare,Healthcare Services,Healthcare Research Analytics & Technology,bse:ComHeader
@@ -1385,6 +1386,7 @@ LEMONTREE,Lemon Tree Hotels Limited,INE970X01018,EQ,Consumer Discretionary,Consu
 LENSKART,Lenskart Solutions Limited,INE956O01016,EQ,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail,bse:ComHeader
 LGBBROSLTD,LG Balakrishnan & Bros Limited,INE337A01034,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,bse:ComHeader
 LGEINDIA,LG Electronics India Limited,INE324D01010,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances,bse:ComHeader
+LGHL,Laxmi Goldorna House Limited,INE258Y01016,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,bse:ComHeader
 LIBERTSHOE,Liberty Shoes Limited,INE557B01019,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear,bse:ComHeader
 LICHSGFIN,LIC Housing Finance Limited,INE115A01026,EQ,Financial Services,Financial Services,Finance,Housing Finance Company,bse:ComHeader
 LICI,Life Insurance Corporation Of India,INE0J1Y01017,EQ,Financial Services,Financial Services,Insurance,Life Insurance,bse:ComHeader
@@ -2492,6 +2494,7 @@ VENTIVE,Ventive Hospitality Limited,INE781S01027,EQ,Consumer Discretionary,Consu
 VENUSPIPES,Venus Pipes & Tubes Limited,INE0JA001018,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,bse:ComHeader
 VENUSREM,Venus Remedies Limited,INE411B01019,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 VERANDA,Veranda Learning Solutions Limited,INE0IQ001011,BE,Consumer Discretionary,Consumer Services,Other Consumer Services,E-Learning,bse:ComHeader
+VERITASFIN,Veritas Finance Limited,INE448U01011,EQ,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC),bse:ComHeader
 VESUVIUS,Vesuvius India Limited,INE386A01023,EQ,Industrials,Capital Goods,Industrial Products,Electrodes & Refractories,bse:ComHeader
 VETO,Veto Switchgears And Cables Limited,INE918N01018,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Consumer Electronics,bse:ComHeader
 VGCL,Vibrant Global Capital Limited,INE761Q01015,EQ,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC),bse:ComHeader
@@ -2615,6 +2618,10 @@ ZUARI,Zuari Agro Chemicals Limited,INE840M01016,EQ,Commodities,Chemicals,Fertili
 ZUARIIND,ZUARI INDUSTRIES LIMITED,INE217A01012,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,bse:ComHeader
 ZYDUSLIFE,Zydus Lifesciences Limited,INE010B01027,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,bse:ComHeader
+BANKA,Banka BioLoo Limited,INE862Y01015,EQ,Utilities,Utilities,Unclassified,Unclassified,"yahoo:Pollution & Treatment Controls (sector only, 100% of 2)"
+ESFL,Essen Speciality Films Limited,INE0ITO01014,EQ,Consumer Discretionary,Consumer Durables,Unclassified,Unclassified,"yahoo:Furnishings Fixtures & Appliances (sector only, 100% of 35)"
+INFINIUM,Infinium Pharmachem Limited,INE0MRE01011,EQ,Commodities,Chemicals,Unclassified,Unclassified,"yahoo:Chemicals (sector only, 83% of 48)"
+OLIL,Oneclick Logistics India Limited,INE0OPS01011,EQ,Services,Services,Transport Services,Logistics Solution Provider,yahoo:Integrated Freight & Logistics (matches 93% of 30 BSE-classified stocks)
 GFSTEELS,,,BE,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 ICICIPRULI,,,EQ,Financial Services,Financial Services,Insurance,Life Insurance,override
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
