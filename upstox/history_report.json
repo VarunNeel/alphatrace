@@ -1,11 +1,11 @@
 {
- "when": "2026-12-16T07:07:13.423990Z",
+ "when": "2026-12-16T22:01:21.785352Z",
  "range": [
   "2026-12-09",
   "2026-12-16"
  ],
- "stocks_requested": 2638,
- "fetched": 2614,
+ "stocks_requested": 2641,
+ "fetched": 2617,
  "empty": [
   "ELCIDIN",
   "UPHOT",
@@ -35,7 +35,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 13015,
+ "bars": 13039,
  "complete": true,
  "stopped_early": false,
  "years_written": [
