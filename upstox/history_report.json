@@ -1,13 +1,14 @@
 {
- "when": "2026-12-15T11:06:48.826924Z",
+ "when": "2026-12-16T07:07:13.423990Z",
  "range": [
-  "2026-12-08",
-  "2026-12-15"
+  "2026-12-09",
+  "2026-12-16"
  ],
- "stocks_requested": 2634,
- "fetched": 2611,
+ "stocks_requested": 2638,
+ "fetched": 2614,
  "empty": [
   "ELCIDIN",
+  "UPHOT",
   "WILLAMAGOR",
   "KALYANI"
  ],
@@ -34,7 +35,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 13005,
+ "bars": 13015,
  "complete": true,
  "stopped_early": false,
  "years_written": [
