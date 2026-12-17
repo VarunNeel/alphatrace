@@ -1,6 +1,6 @@
 {
- "when_ist": "2026-12-17T01:41",
- "trading_day": "2026-12-15",
+ "when_ist": "2026-12-17T22:38",
+ "trading_day": "2026-12-16",
  "underlyings": {
   "NIFTY": {
    "key": "NSE_INDEX|Nifty 50",
@@ -34,10 +34,10 @@
     },
     {
      "expiry": "2027-02-23",
-     "rows": 280
+     "rows": 292
     }
    ],
-   "rows": 1186,
+   "rows": 1198,
    "errors": []
   },
   "FINNIFTY": {
@@ -79,5 +79,5 @@
    "errors": []
   }
  },
- "total_rows": 3546
+ "total_rows": 3558
 }
