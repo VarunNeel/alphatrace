@@ -65,19 +65,19 @@
   },
   {
    "date": "2026-12-10",
-   "history": 2618,
+   "history": 2617,
    "daily": 2617,
    "state": "ok"
   },
   {
    "date": "2026-12-11",
-   "history": 2618,
+   "history": 2617,
    "daily": 2600,
    "state": "ok"
   },
   {
    "date": "2026-12-14",
-   "history": 2621,
+   "history": 2620,
    "daily": 2621,
    "state": "ok"
   },
@@ -89,16 +89,16 @@
   },
   {
    "date": "2026-12-16",
-   "history": 2612,
+   "history": 23,
    "daily": 2613,
-   "state": "history is a snapshot"
+   "state": "history incomplete"
   }
  ],
  "issues": [
   {
-   "kind": "history_stale",
+   "kind": "history_incomplete",
    "date": "2026-12-16",
-   "detail": "1129 of 2612 closes differ from the final daily file (mid-day snapshot)",
+   "detail": "history has 23 of ~2604 stocks; the daily file has 2613",
    "fixable": true
   },
   {
@@ -243,22 +243,16 @@
   }
  ],
  "unfixable_holes": 2,
- "quarantine_total": 55,
+ "quarantine_total": 54,
  "quarantine_recent": [
   [
    "2026-12-08",
    "MITTAL",
    "1-day move +914% (possible unadjusted split/bonus)",
    "7"
-  ],
-  [
-   "2026-12-16",
-   "ARCOTECH",
-   "zero/negative/empty price",
-   "9.66"
   ]
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-16T22:13:48Z"
+ "generated_utc": "2026-12-17T09:54:23Z"
 }
