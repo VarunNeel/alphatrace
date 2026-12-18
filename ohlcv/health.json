@@ -1,8 +1,14 @@
 {
  "status": "warn",
- "last_history_date": "2026-12-16",
- "universe": 2604,
+ "last_history_date": "2026-12-17",
+ "universe": 2602,
  "days": [
+  {
+   "date": "2026-11-26",
+   "history": 2615,
+   "daily": 2610,
+   "state": "ok"
+  },
   {
    "date": "2026-11-27",
    "history": 2616,
@@ -59,54 +65,36 @@
   },
   {
    "date": "2026-12-10",
-   "history": 2617,
+   "history": 2601,
    "daily": 2617,
    "state": "ok"
   },
   {
    "date": "2026-12-11",
-   "history": 2617,
+   "history": 2601,
    "daily": 2600,
    "state": "ok"
   },
   {
    "date": "2026-12-14",
-   "history": 2620,
+   "history": 2604,
    "daily": 2621,
    "state": "ok"
   },
   {
    "date": "2026-12-15",
-   "history": 2621,
+   "history": 2604,
    "daily": 2604,
    "state": "ok"
   },
   {
    "date": "2026-12-16",
-   "history": 23,
+   "history": 2604,
    "daily": 2622,
-   "state": "history incomplete"
-  },
-  {
-   "date": "2026-12-17",
-   "history": 0,
-   "daily": 2617,
-   "state": "history incomplete"
+   "state": "ok"
   }
  ],
  "issues": [
-  {
-   "kind": "history_incomplete",
-   "date": "2026-12-16",
-   "detail": "history has 23 of ~2604 stocks; the daily file has 2622",
-   "fixable": true
-  },
-  {
-   "kind": "history_incomplete",
-   "date": "2026-12-17",
-   "detail": "history has 0 of ~2604 stocks; the daily file has 2617",
-   "fixable": true
-  },
   {
    "kind": "hole",
    "date": "2026-12-07",
@@ -249,16 +237,28 @@
   }
  ],
  "unfixable_holes": 2,
- "quarantine_total": 54,
+ "quarantine_total": 56,
  "quarantine_recent": [
   [
    "2026-12-08",
    "MITTAL",
    "1-day move +914% (possible unadjusted split/bonus)",
    "7"
+  ],
+  [
+   "2026-12-16",
+   "ARCOTECH",
+   "1-day move +339% (possible unadjusted split/bonus)",
+   "9.66"
+  ],
+  [
+   "2026-12-16",
+   "TANFACIND",
+   "1-day move +24528% (possible unadjusted split/bonus)",
+   "3558.8"
   ]
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-17T19:02:12Z"
+ "generated_utc": "2026-12-18T09:39:34Z"
 }
