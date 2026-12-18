@@ -7,7 +7,7 @@ FORMAT  Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY     
 COMMANDS
   daily   python global_markets.py daily  [--days 150] [--out global]
             global/GLOBAL_LATEST.csv                    the last --days calendar days, every symbol (the app pulls this every day)
-  full    python global_markets.py full   [--from 2016-08-01] [--out global]
+  full    python global_markets.py full   [--from 1990-01-01] [--out global]
             global/GLOBAL_MARKETS_10Y_DAILY.csv.gz      the whole history (the app pulls this the first time)
             global/GLOBAL_LATEST.csv                    also refreshed
   Both write global/missing.txt - symbols Yahoo returned nothing for (so a wrong code never stops the run).
@@ -96,7 +96,7 @@ def write_csv(path, rows, gz=False):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["daily", "full"])
-    ap.add_argument("--days", type=int, default=150); ap.add_argument("--from", dest="frm", default="2016-08-01"); ap.add_argument("--out", default="global")
+    ap.add_argument("--days", type=int, default=150); ap.add_argument("--from", dest="frm", default="1990-01-01"); ap.add_argument("--out", default="global")
     a = ap.parse_args(); today = dt.date.today(); end = (today + dt.timedelta(days=2)).isoformat()
     if a.mode == "full":
         rows, missing = collect(a.frm, end)
