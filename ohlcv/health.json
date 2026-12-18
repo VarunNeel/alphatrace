@@ -1,250 +1,103 @@
 {
- "status": "warn",
- "last_history_date": "2026-12-17",
- "universe": 2602,
+ "status": "ok",
+ "last_history_date": "2026-12-18",
+ "universe": 2614,
  "days": [
   {
-   "date": "2026-11-26",
-   "history": 2615,
-   "daily": 2610,
-   "state": "ok"
-  },
-  {
-   "date": "2026-11-27",
-   "history": 2616,
-   "daily": 2611,
-   "state": "ok"
-  },
-  {
    "date": "2026-11-30",
-   "history": 2616,
+   "history": 2617,
    "daily": 2613,
    "state": "ok"
   },
   {
    "date": "2026-12-01",
-   "history": 2616,
+   "history": 2617,
    "daily": 2595,
    "state": "ok"
   },
   {
    "date": "2026-12-02",
-   "history": 2616,
+   "history": 2617,
    "daily": 2613,
    "state": "ok"
   },
   {
    "date": "2026-12-03",
-   "history": 2617,
+   "history": 2618,
    "daily": 2616,
    "state": "ok"
   },
   {
    "date": "2026-12-04",
-   "history": 2617,
+   "history": 2618,
    "daily": 2598,
    "state": "ok"
   },
   {
    "date": "2026-12-07",
-   "history": 2617,
+   "history": 2618,
    "daily": 2616,
    "state": "ok"
   },
   {
    "date": "2026-12-08",
-   "history": 2600,
+   "history": 2619,
    "daily": 2617,
    "state": "ok"
   },
   {
    "date": "2026-12-09",
-   "history": 2618,
+   "history": 2619,
    "daily": 2618,
    "state": "ok"
   },
   {
    "date": "2026-12-10",
-   "history": 2601,
+   "history": 2619,
    "daily": 2617,
    "state": "ok"
   },
   {
    "date": "2026-12-11",
-   "history": 2601,
+   "history": 2619,
    "daily": 2600,
    "state": "ok"
   },
   {
    "date": "2026-12-14",
-   "history": 2604,
+   "history": 2622,
    "daily": 2621,
    "state": "ok"
   },
   {
    "date": "2026-12-15",
-   "history": 2604,
+   "history": 2622,
    "daily": 2604,
    "state": "ok"
   },
   {
    "date": "2026-12-16",
-   "history": 2604,
+   "history": 2622,
    "daily": 2622,
+   "state": "ok"
+  },
+  {
+   "date": "2026-12-17",
+   "history": 2622,
+   "daily": 2604,
+   "state": "ok"
+  },
+  {
+   "date": "2026-12-18",
+   "history": 2614,
+   "daily": 2614,
    "state": "ok"
   }
  ],
- "issues": [
-  {
-   "kind": "hole",
-   "date": "2026-12-07",
-   "symbol": "ADVENTHTL",
-   "detail": "ADVENTHTL is missing 18 trading day(s): 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-16\u2026",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-10-22",
-   "symbol": "ELCIDIN",
-   "detail": "ELCIDIN is missing 2 trading day(s): 2026-10-14, 2026-10-22",
-   "fixable": false
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "AGASTYAEN",
-   "detail": "AGASTYAEN is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "SSRETAIL",
-   "detail": "SSRETAIL is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "ELEVATE",
-   "detail": "ELEVATE is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "SWASTIKAIN",
-   "detail": "SWASTIKAIN is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "AONESTEELS",
-   "detail": "AONESTEELS is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "ACEVECTOR",
-   "detail": "ACEVECTOR is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "GERMAN",
-   "detail": "GERMAN is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "ORIENTCABL",
-   "detail": "ORIENTCABL is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "NITYAS",
-   "detail": "NITYAS is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "VNL",
-   "detail": "VNL is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "TRIVENIPT",
-   "detail": "TRIVENIPT is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "FUSIONCX",
-   "detail": "FUSIONCX is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "BONFIG",
-   "detail": "BONFIG is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "SMT",
-   "detail": "SMT is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "TONBO",
-   "detail": "TONBO is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "ZETWERK",
-   "detail": "ZETWERK is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "SFCTECH",
-   "detail": "SFCTECH is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  },
-  {
-   "kind": "hole",
-   "date": "2026-12-08",
-   "symbol": "BCSSL",
-   "detail": "BCSSL is missing 1 trading day(s): 2026-12-08",
-   "fixable": true
-  }
- ],
- "unfixable_holes": 2,
- "quarantine_total": 56,
+ "issues": [],
+ "unfixable_holes": 0,
+ "quarantine_total": 53,
  "quarantine_recent": [
-  [
-   "2026-12-08",
-   "MITTAL",
-   "1-day move +914% (possible unadjusted split/bonus)",
-   "7"
-  ],
   [
    "2026-12-16",
    "ARCOTECH",
@@ -260,5 +113,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-18T09:39:34Z"
+ "generated_utc": "2026-12-18T18:57:24Z"
 }
