@@ -8,6 +8,15 @@
   "rows": 2327,
   "yahoo": "ACEINTEG.NS"
  },
+ "^CNXIT": {
+  "at": "2026-12-19T01:24:16Z",
+  "file": "CNXIT.csv",
+  "first": "2007-09-17",
+  "kind": "index",
+  "last": "2026-12-17",
+  "rows": 4738,
+  "yahoo": "^CNXIT"
+ },
  "^CNXSC": {
   "at": "2026-12-19T00:01:42Z",
   "file": "CNXSC.csv",
