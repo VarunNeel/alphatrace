@@ -16,5 +16,14 @@
   "last": "2026-12-18",
   "rows": 1,
   "yahoo": "^CNXSC"
+ },
+ "^NSEBANK": {
+  "at": "2026-12-19T01:23:05Z",
+  "file": "NSEBANK.csv",
+  "first": "2007-09-17",
+  "kind": "index",
+  "last": "2026-12-17",
+  "rows": 4738,
+  "yahoo": "^NSEBANK"
  }
 }
