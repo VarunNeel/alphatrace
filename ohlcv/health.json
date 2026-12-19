@@ -1,100 +1,233 @@
 {
- "status": "ok",
+ "status": "warn",
  "last_history_date": "2026-12-18",
- "universe": 2614,
+ "universe": 2599,
  "days": [
   {
    "date": "2026-11-30",
-   "history": 2617,
+   "history": 2599,
    "daily": 2613,
    "state": "ok"
   },
   {
    "date": "2026-12-01",
-   "history": 2617,
+   "history": 2599,
    "daily": 2595,
    "state": "ok"
   },
   {
    "date": "2026-12-02",
-   "history": 2617,
+   "history": 2599,
    "daily": 2613,
    "state": "ok"
   },
   {
    "date": "2026-12-03",
-   "history": 2618,
+   "history": 2600,
    "daily": 2616,
    "state": "ok"
   },
   {
    "date": "2026-12-04",
-   "history": 2618,
+   "history": 2600,
    "daily": 2598,
    "state": "ok"
   },
   {
    "date": "2026-12-07",
-   "history": 2618,
+   "history": 2600,
    "daily": 2616,
    "state": "ok"
   },
   {
    "date": "2026-12-08",
-   "history": 2619,
+   "history": 2601,
    "daily": 2617,
    "state": "ok"
   },
   {
    "date": "2026-12-09",
-   "history": 2619,
+   "history": 2601,
    "daily": 2618,
    "state": "ok"
   },
   {
    "date": "2026-12-10",
-   "history": 2619,
+   "history": 2601,
    "daily": 2617,
    "state": "ok"
   },
   {
    "date": "2026-12-11",
-   "history": 2619,
+   "history": 2601,
    "daily": 2600,
    "state": "ok"
   },
   {
    "date": "2026-12-14",
-   "history": 2622,
+   "history": 2604,
    "daily": 2621,
    "state": "ok"
   },
   {
    "date": "2026-12-15",
-   "history": 2622,
+   "history": 2604,
    "daily": 2604,
    "state": "ok"
   },
   {
    "date": "2026-12-16",
-   "history": 2622,
+   "history": 2604,
    "daily": 2622,
    "state": "ok"
   },
   {
    "date": "2026-12-17",
-   "history": 2622,
-   "daily": 2604,
+   "history": 2604,
+   "daily": 2622,
    "state": "ok"
   },
   {
    "date": "2026-12-18",
-   "history": 2614,
-   "daily": 2614,
-   "state": "ok"
+   "history": 849,
+   "daily": 2617,
+   "state": "history incomplete"
   }
  ],
- "issues": [],
+ "issues": [
+  {
+   "kind": "history_incomplete",
+   "date": "2026-12-18",
+   "detail": "history has 849 of ~2599 stocks; the daily file has 2617",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "AGASTYAEN",
+   "detail": "AGASTYAEN is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "SSRETAIL",
+   "detail": "SSRETAIL is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "ELEVATE",
+   "detail": "ELEVATE is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "SWASTIKAIN",
+   "detail": "SWASTIKAIN is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "AONESTEELS",
+   "detail": "AONESTEELS is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "ACEVECTOR",
+   "detail": "ACEVECTOR is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "GERMAN",
+   "detail": "GERMAN is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "ORIENTCABL",
+   "detail": "ORIENTCABL is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "NITYAS",
+   "detail": "NITYAS is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "VNL",
+   "detail": "VNL is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "TRIVENIPT",
+   "detail": "TRIVENIPT is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "FUSIONCX",
+   "detail": "FUSIONCX is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "BONFIG",
+   "detail": "BONFIG is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "SMT",
+   "detail": "SMT is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "TONBO",
+   "detail": "TONBO is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "ZETWERK",
+   "detail": "ZETWERK is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "SFCTECH",
+   "detail": "SFCTECH is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-17",
+   "symbol": "BCSSL",
+   "detail": "BCSSL is missing 15 trading day(s): 2026-11-19, 2026-11-20, 2026-11-25, 2026-11-26\u2026",
+   "fixable": true
+  }
+ ],
  "unfixable_holes": 0,
  "quarantine_total": 53,
  "quarantine_recent": [
@@ -113,5 +246,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-18T18:57:24Z"
+ "generated_utc": "2026-12-19T09:16:31Z"
 }
