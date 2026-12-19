@@ -1,0 +1,11 @@
+{
+ "^NSEI": {
+  "at": "2026-12-19T00:00:27Z",
+  "file": "NSEI.csv",
+  "first": "2007-09-17",
+  "kind": "index",
+  "last": "2026-12-17",
+  "rows": 4723,
+  "yahoo": "^NSEI"
+ }
+}
