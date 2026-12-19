@@ -1,11 +1,11 @@
 {
- "^NSEI": {
-  "at": "2026-12-19T00:00:27Z",
-  "file": "NSEI.csv",
-  "first": "2007-09-17",
+ "^CNXSC": {
+  "at": "2026-12-19T00:01:42Z",
+  "file": "CNXSC.csv",
+  "first": "2026-12-18",
   "kind": "index",
-  "last": "2026-12-17",
-  "rows": 4723,
-  "yahoo": "^NSEI"
+  "last": "2026-12-18",
+  "rows": 1,
+  "yahoo": "^CNXSC"
  }
 }
