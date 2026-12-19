@@ -1,4 +1,13 @@
 {
+ "KALYANI": {
+  "at": "2026-12-19T00:05:52Z",
+  "file": "KALYANI.csv",
+  "first": "2025-07-02",
+  "kind": "stock",
+  "last": "2026-12-17",
+  "rows": 362,
+  "yahoo": "KALYANI.NS"
+ },
  "^CNXSC": {
   "at": "2026-12-19T00:01:42Z",
   "file": "CNXSC.csv",
