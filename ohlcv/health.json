@@ -4,12 +4,6 @@
  "universe": 2599,
  "days": [
   {
-   "date": "2026-11-30",
-   "history": 2599,
-   "daily": 2613,
-   "state": "ok"
-  },
-  {
    "date": "2026-12-01",
    "history": 2599,
    "daily": 2595,
@@ -90,7 +84,13 @@
   {
    "date": "2026-12-18",
    "history": 849,
-   "daily": 2604,
+   "daily": 2620,
+   "state": "history incomplete"
+  },
+  {
+   "date": "2026-12-21",
+   "history": 0,
+   "daily": 2621,
    "state": "history incomplete"
   }
  ],
@@ -98,7 +98,13 @@
   {
    "kind": "history_incomplete",
    "date": "2026-12-18",
-   "detail": "history has 849 of ~2599 stocks; the daily file has 2604",
+   "detail": "history has 849 of ~2599 stocks; the daily file has 2620",
+   "fixable": true
+  },
+  {
+   "kind": "history_incomplete",
+   "date": "2026-12-21",
+   "detail": "history has 0 of ~2599 stocks; the daily file has 2621",
    "fixable": true
   },
   {
@@ -246,5 +252,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-21T10:38:52Z"
+ "generated_utc": "2026-12-21T22:05:50Z"
 }
