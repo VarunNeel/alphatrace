@@ -1,11 +1,11 @@
 {
- "when": "2026-12-18T18:29:07.094826Z",
+ "when": "2026-12-21T22:03:52.007011Z",
  "range": [
-  "2026-12-11",
-  "2026-12-18"
+  "2026-12-14",
+  "2026-12-21"
  ],
- "stocks_requested": 2644,
- "fetched": 2620,
+ "stocks_requested": 2646,
+ "fetched": 2625,
  "empty": [
   "ELCIDIN",
   "WILLAMAGOR",
@@ -29,13 +29,10 @@
   "VIRAT",
   "GFSTEELS",
   "PARSVNATH",
-  "VIVIMEDLAB",
-  "LASA",
-  "SELMC",
-  "UNIVAFOODS"
+  "VIVIMEDLAB"
  ],
  "errors": [],
- "bars": 13040,
+ "bars": 15435,
  "complete": true,
  "stopped_early": false,
  "years_written": [
