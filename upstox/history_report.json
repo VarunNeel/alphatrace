@@ -1,12 +1,13 @@
 {
- "when": "2026-12-21T22:03:52.007011Z",
+ "when": "2026-12-22T20:16:06.437428Z",
  "range": [
-  "2026-12-14",
-  "2026-12-21"
+  "2026-12-15",
+  "2026-12-22"
  ],
  "stocks_requested": 2646,
- "fetched": 2625,
+ "fetched": 2620,
  "empty": [
+  "ASSAMENT",
   "ELCIDIN",
   "WILLAMAGOR",
   "KALYANI"
@@ -28,11 +29,15 @@
   "UMIYA-MRO",
   "VIRAT",
   "GFSTEELS",
+  "HITECHCORP",
   "PARSVNATH",
-  "VIVIMEDLAB"
+  "VIVIMEDLAB",
+  "LASA",
+  "SELMC",
+  "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 15435,
+ "bars": 15136,
  "complete": true,
  "stopped_early": false,
  "years_written": [
