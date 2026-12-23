@@ -39,7 +39,6 @@ APH,Amphenol,Information Technology,Electronic Equipment Instruments & Component
 APO,Apollo Global Management,Financials,Capital Markets,Asset Management & Custody Banks
 APP,AppLovin,Communication Services,Media,Advertising
 APTV,Aptiv,Consumer Discretionary,Automobile Components,Automotive Parts & Equipment
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,Office REITs
 ARES,Ares Management,Financials,Capital Markets,Asset Management & Custody Banks
 ATO,Atmos Energy,Utilities,Gas Utilities,Gas Utilities
 AVGO,Broadcom,Information Technology,Semiconductors & Semiconductor Equipment,Semiconductors
@@ -281,6 +280,7 @@ LIN,Linde plc,Materials,Chemicals,Industrial Gases
 LITE,Lumentum,Information Technology,Communications Equipment,Communications Equipment
 LLY,Lilly (Eli),Health Care,Pharmaceuticals,Pharmaceuticals
 LMT,Lockheed Martin,Industrials,Aerospace & Defense,Aerospace & Defense
+LNG,Cheniere Energy,Energy,Oil Gas & Consumable Fuels,Oil & Gas Storage & Transportation
 LNT,Alliant Energy,Utilities,Electric Utilities,Electric Utilities
 LOW,Lowe's,Consumer Discretionary,Specialty Retail,Home Improvement Retail
 LRCX,Lam Research,Information Technology,Semiconductors & Semiconductor Equipment,Semiconductor Materials & Equipment
@@ -307,7 +307,6 @@ MLM,Martin Marietta Materials,Materials,Construction Materials,Construction Mate
 MMM,3M,Industrials,Industrial Conglomerates,Industrial Conglomerates
 MNST,Monster Beverage,Consumer Staples,Beverages,Soft Drinks & Non-alcoholic Beverages
 MO,Altria,Consumer Staples,Tobacco,Tobacco
-MOS,Mosaic Company (The),Materials,Chemicals,Fertilizers & Agricultural Chemicals
 MPC,Marathon Petroleum,Energy,Oil Gas & Consumable Fuels,Oil & Gas Refining & Marketing
 MPWR,Monolithic Power Systems,Information Technology,Semiconductors & Semiconductor Equipment,Semiconductors
 MRK,Merck & Co.,Health Care,Pharmaceuticals,Pharmaceuticals
@@ -391,6 +390,7 @@ RJF,Raymond James Financial,Financials,Capital Markets,Investment Banking & Brok
 RKT,Rocket Companies,Financials,Financial Services,Commercial & Residential Mortgage Finance
 RL,Ralph Lauren Corporation,Consumer Discretionary,Apparel  Accessories & Luxury Goods,Apparel  Accessories & Luxury Goods
 RMD,ResMed,Health Care,Health Care Equipment & Supplies,Health Care Equipment
+ROIV,Roivant Sciences,Health Care,Biotechnology,Biotechnology
 ROK,Rockwell Automation,Industrials,Electrical Equipment,Electrical Components & Equipment
 ROL,Rollins  Inc.,Industrials,Commercial Services & Supplies,Environmental & Facilities Services
 ROP,Roper Technologies,Information Technology,Electronic Equipment Instruments & Components,Electronic Equipment & Instruments

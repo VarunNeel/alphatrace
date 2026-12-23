@@ -39,7 +39,6 @@ APH.US,Amphenol,Information Technology,Information Technology,Electronic Equipme
 APO.US,Apollo Global Management,Financials,Financials,Capital Markets,Asset Management & Custody Banks
 APP.US,AppLovin,Communication Services,Communication Services,Media,Advertising
 APTV.US,Aptiv,Consumer Discretionary,Consumer Discretionary,Automobile Components,Automotive Parts & Equipment
-ARE.US,Alexandria Real Estate Equities,Real Estate,Real Estate,Office REITs,Office REITs
 ARES.US,Ares Management,Financials,Financials,Capital Markets,Asset Management & Custody Banks
 ATO.US,Atmos Energy,Utilities,Utilities,Gas Utilities,Gas Utilities
 AVGO.US,Broadcom,Information Technology,Information Technology,Semiconductors & Semiconductor Equipment,Semiconductors
@@ -281,6 +280,7 @@ LIN.US,Linde plc,Materials,Materials,Chemicals,Industrial Gases
 LITE.US,Lumentum,Information Technology,Information Technology,Communications Equipment,Communications Equipment
 LLY.US,Lilly (Eli),Health Care,Health Care,Pharmaceuticals,Pharmaceuticals
 LMT.US,Lockheed Martin,Industrials,Industrials,Aerospace & Defense,Aerospace & Defense
+LNG.US,Cheniere Energy,Energy,Energy,Oil Gas & Consumable Fuels,Oil & Gas Storage & Transportation
 LNT.US,Alliant Energy,Utilities,Utilities,Electric Utilities,Electric Utilities
 LOW.US,Lowe's,Consumer Discretionary,Consumer Discretionary,Specialty Retail,Home Improvement Retail
 LRCX.US,Lam Research,Information Technology,Information Technology,Semiconductors & Semiconductor Equipment,Semiconductor Materials & Equipment
@@ -307,7 +307,6 @@ MLM.US,Martin Marietta Materials,Materials,Materials,Construction Materials,Cons
 MMM.US,3M,Industrials,Industrials,Industrial Conglomerates,Industrial Conglomerates
 MNST.US,Monster Beverage,Consumer Staples,Consumer Staples,Beverages,Soft Drinks & Non-alcoholic Beverages
 MO.US,Altria,Consumer Staples,Consumer Staples,Tobacco,Tobacco
-MOS.US,Mosaic Company (The),Materials,Materials,Chemicals,Fertilizers & Agricultural Chemicals
 MPC.US,Marathon Petroleum,Energy,Energy,Oil Gas & Consumable Fuels,Oil & Gas Refining & Marketing
 MPWR.US,Monolithic Power Systems,Information Technology,Information Technology,Semiconductors & Semiconductor Equipment,Semiconductors
 MRK.US,Merck & Co.,Health Care,Health Care,Pharmaceuticals,Pharmaceuticals
@@ -391,6 +390,7 @@ RJF.US,Raymond James Financial,Financials,Financials,Capital Markets,Investment 
 RKT.US,Rocket Companies,Financials,Financials,Financial Services,Commercial & Residential Mortgage Finance
 RL.US,Ralph Lauren Corporation,Consumer Discretionary,Consumer Discretionary,Apparel Accessories & Luxury Goods,Apparel Accessories & Luxury Goods
 RMD.US,ResMed,Health Care,Health Care,Health Care Equipment & Supplies,Health Care Equipment
+ROIV.US,Roivant Sciences,Health Care,Health Care,Biotechnology,Biotechnology
 ROK.US,Rockwell Automation,Industrials,Industrials,Electrical Equipment,Electrical Components & Equipment
 ROL.US,Rollins  Inc.,Industrials,Industrials,Commercial Services & Supplies,Environmental & Facilities Services
 ROP.US,Roper Technologies,Information Technology,Information Technology,Electronic Equipment Instruments & Components,Electronic Equipment & Instruments
