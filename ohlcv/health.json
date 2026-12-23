@@ -1,6 +1,6 @@
 {
  "status": "warn",
- "last_history_date": "2026-12-21",
+ "last_history_date": "2026-12-22",
  "universe": 2599,
  "days": [
   {
@@ -83,28 +83,22 @@
   },
   {
    "date": "2026-12-21",
-   "history": 27,
-   "daily": 2604,
-   "state": "history incomplete"
+   "history": 2622,
+   "daily": 2622,
+   "state": "ok"
   },
   {
    "date": "2026-12-22",
-   "history": 0,
-   "daily": 2617,
+   "history": 27,
+   "daily": 2604,
    "state": "history incomplete"
   }
  ],
  "issues": [
   {
    "kind": "history_incomplete",
-   "date": "2026-12-21",
-   "detail": "history has 27 of ~2599 stocks; the daily file has 2604",
-   "fixable": true
-  },
-  {
-   "kind": "history_incomplete",
    "date": "2026-12-22",
-   "detail": "history has 0 of ~2599 stocks; the daily file has 2617",
+   "detail": "history has 27 of ~2599 stocks; the daily file has 2604",
    "fixable": true
   },
   {
@@ -259,5 +253,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-22T20:27:21Z"
+ "generated_utc": "2026-12-23T10:05:16Z"
 }
