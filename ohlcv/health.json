@@ -1,6 +1,6 @@
 {
  "status": "warn",
- "last_history_date": "2026-12-23",
+ "last_history_date": "2026-12-24",
  "universe": 2600,
  "days": [
   {
@@ -59,52 +59,46 @@
   },
   {
    "date": "2026-12-17",
-   "history": 2603,
+   "history": 2602,
    "daily": 2604,
    "state": "ok"
   },
   {
    "date": "2026-12-18",
-   "history": 2603,
+   "history": 2602,
    "daily": 2621,
    "state": "ok"
   },
   {
    "date": "2026-12-21",
-   "history": 2604,
+   "history": 2603,
    "daily": 2622,
    "state": "ok"
   },
   {
    "date": "2026-12-22",
-   "history": 2604,
+   "history": 2603,
    "daily": 2622,
    "state": "ok"
   },
   {
    "date": "2026-12-23",
-   "history": 47,
-   "daily": 2603,
-   "state": "history incomplete"
+   "history": 2603,
+   "daily": 2604,
+   "state": "ok"
   },
   {
    "date": "2026-12-24",
-   "history": 0,
-   "daily": 2611,
+   "history": 51,
+   "daily": 2617,
    "state": "history incomplete"
   }
  ],
  "issues": [
   {
    "kind": "history_incomplete",
-   "date": "2026-12-23",
-   "detail": "history has 47 of ~2600 stocks; the daily file has 2603",
-   "fixable": true
-  },
-  {
-   "kind": "history_incomplete",
    "date": "2026-12-24",
-   "detail": "history has 0 of ~2600 stocks; the daily file has 2611",
+   "detail": "history has 51 of ~2600 stocks; the daily file has 2617",
    "fixable": true
   },
   {
@@ -242,7 +236,7 @@
   }
  ],
  "unfixable_holes": 0,
- "quarantine_total": 54,
+ "quarantine_total": 55,
  "quarantine_recent": [
   [
    "2026-12-16",
@@ -261,9 +255,15 @@
    "TANFACIND",
    "1-day move +24528% (possible unadjusted split/bonus)",
    "3558.8"
+  ],
+  [
+   "2026-12-17",
+   "SBCL",
+   "1-day move -66% (possible unadjusted split/bonus)",
+   "396.1"
   ]
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-24T19:59:46Z"
+ "generated_utc": "2026-12-25T10:37:30Z"
 }
