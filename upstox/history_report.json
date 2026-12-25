@@ -1,14 +1,15 @@
 {
- "when": "2026-12-24T19:48:08.330254Z",
+ "when": "2026-12-25T19:36:35.907717Z",
  "range": [
-  "2026-12-17",
-  "2026-12-24"
+  "2026-12-18",
+  "2026-12-25"
  ],
- "stocks_requested": 2648,
- "fetched": 2622,
+ "stocks_requested": 2652,
+ "fetched": 2628,
  "empty": [
   "ASSAMENT",
   "ELCIDIN",
+  "MITTAL",
   "WILLAMAGOR",
   "KALYANI"
  ],
@@ -21,7 +22,6 @@
   "ICICIPRULI",
   "LAL",
   "MAHSCOOTER",
-  "MITTAL",
   "NOVARTIND",
   "ROML",
   "SHUKRAPHAR",
@@ -32,17 +32,21 @@
   "HITECHCORP",
   "PARSVNATH",
   "VIVIMEDLAB",
-  "LASA",
-  "SELMC",
-  "UNIVAFOODS"
+  "SELMC"
  ],
  "errors": [],
- "bars": 13232,
+ "bars": 13066,
  "complete": true,
  "stopped_early": false,
  "years_written": [
   "2026"
  ],
- "big_jumps_over_35pct": [],
+ "big_jumps_over_35pct": [
+  {
+   "symbol": "SBCL",
+   "date": "2026-12-24",
+   "move_pct": -66.9
+  }
+ ],
  "note": "Upstox prices are not adjusted for splits/bonus: a big one-day jump that is really a split is listed in big_jumps."
 }
