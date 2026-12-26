@@ -66,6 +66,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-18,191.51,191.51,194.78,191.5,192.01,3814300,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-18,576.17,576.17,578.69,567.38,569.49,24656300,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-18,72.68,72.68,73.86,71.4,71.6,4504300,BRO.US,Brown & Brown,US Stocks,United States
+2026-12-18,45.01,45.01,46.19,44.96,45.35,26916400,BSX.US,Boston Scientific,US Stocks,United States
 2026-12-18,113.67,113.67,115.01,112.29,112.4,16924700,BX.US,Blackstone Inc.,US Stocks,United States
 2026-12-18,62.75,62.75,63.34,62.47,62.51,2018400,BXP.US,BXP  Inc.,US Stocks,United States
 2026-12-18,110.44,110.44,111.11,108.8,108.8,22432600,C.US,Citigroup,US Stocks,United States
@@ -568,6 +569,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-21,192.26,192.26,194.71,191.52,192.83,946400,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-21,577.74,577.74,580.26,574.8,575.04,4294300,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-21,72.81,72.81,73.47,72.27,72.33,1941800,BRO.US,Brown & Brown,US Stocks,United States
+2026-12-21,45.54,45.54,45.89,44.84,44.95,15484200,BSX.US,Boston Scientific,US Stocks,United States
 2026-12-21,115.61,115.61,116.0,114.0,114.08,4011600,BX.US,Blackstone Inc.,US Stocks,United States
 2026-12-21,62.99,62.99,63.63,62.48,62.59,1087700,BXP.US,BXP  Inc.,US Stocks,United States
 2026-12-21,110.65,110.65,111.0,109.7,110.79,10470800,C.US,Citigroup,US Stocks,United States
@@ -1070,6 +1072,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-22,196.72,196.72,196.85,193.22,194.34,1302200,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-22,584.17,584.17,585.0,580.6,582.96,3805700,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-22,72.5,72.5,73.92,72.15,73.45,1908600,BRO.US,Brown & Brown,US Stocks,United States
+2026-12-22,45.85,45.85,46.5,45.47,46.06,17040200,BSX.US,Boston Scientific,US Stocks,United States
 2026-12-22,114.26,114.26,116.14,113.41,114.84,4305500,BX.US,Blackstone Inc.,US Stocks,United States
 2026-12-22,62.72,62.72,63.39,62.53,63.35,1570600,BXP.US,BXP  Inc.,US Stocks,United States
 2026-12-22,110.43,110.43,111.0,109.3,111.0,7932200,C.US,Citigroup,US Stocks,United States
@@ -1572,6 +1575,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-23,196.99,196.99,199.77,196.93,198.12,1092100,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-23,585.42,585.42,588.49,584.87,587.39,3194400,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-23,73.06,73.06,73.4,72.74,73.01,1450800,BRO.US,Brown & Brown,US Stocks,United States
+2026-12-23,46.53,46.53,46.65,45.84,46.19,8653100,BSX.US,Boston Scientific,US Stocks,United States
 2026-12-23,113.54,113.54,114.24,111.52,113.74,3452200,BX.US,Blackstone Inc.,US Stocks,United States
 2026-12-23,63.24,63.24,63.25,62.24,62.87,969500,BXP.US,BXP  Inc.,US Stocks,United States
 2026-12-23,111.48,111.48,111.51,109.92,110.31,6131100,C.US,Citigroup,US Stocks,United States
@@ -2074,6 +2078,7 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-24,198.3,198.3,198.42,196.9,197.7,307200,BR.US,Broadridge Financial Solutions,US Stocks,United States
 2026-12-24,587.84,587.84,588.5,585.76,586.8,1252000,BRK-B.US,Berkshire Hathaway,US Stocks,United States
 2026-12-24,74.2,74.2,74.27,73.15,73.31,1035600,BRO.US,Brown & Brown,US Stocks,United States
+2026-12-24,47.05,47.05,47.14,46.55,46.73,4609700,BSX.US,Boston Scientific,US Stocks,United States
 2026-12-24,115.67,115.67,115.97,113.71,114.49,1745300,BX.US,Blackstone Inc.,US Stocks,United States
 2026-12-24,63.85,63.85,63.85,63.08,63.26,311800,BXP.US,BXP  Inc.,US Stocks,United States
 2026-12-24,112.22,112.22,112.46,111.75,111.92,3907500,C.US,Citigroup,US Stocks,United States
