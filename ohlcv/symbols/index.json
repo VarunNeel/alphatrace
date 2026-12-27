@@ -1,4 +1,13 @@
 {
+ "ACCENTMIC": {
+  "at": "2026-12-27T00:29:41Z",
+  "file": "ACCENTMIC.csv",
+  "first": "2023-12-15",
+  "kind": "stock",
+  "last": "2026-12-24",
+  "rows": 745,
+  "yahoo": "ACCENTMIC.NS"
+ },
  "ACEINTEG": {
   "at": "2026-12-19T00:06:59Z",
   "file": "ACEINTEG.csv",
