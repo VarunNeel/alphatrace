@@ -84,13 +84,13 @@
   {
    "date": "2026-12-23",
    "history": 2622,
-   "daily": 2622,
+   "daily": 2604,
    "state": "ok"
   },
   {
    "date": "2026-12-24",
    "history": 2647,
-   "daily": 2647,
+   "daily": 2604,
    "state": "ok"
   }
  ],
@@ -127,5 +127,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-27T18:54:00Z"
+ "generated_utc": "2026-12-28T11:34:54Z"
 }
