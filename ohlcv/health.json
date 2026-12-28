@@ -4,12 +4,6 @@
  "universe": 2614,
  "days": [
   {
-   "date": "2026-12-04",
-   "history": 2617,
-   "daily": 2598,
-   "state": "ok"
-  },
-  {
    "date": "2026-12-07",
    "history": 2617,
    "daily": 2616,
@@ -90,11 +84,23 @@
   {
    "date": "2026-12-24",
    "history": 2647,
-   "daily": 2604,
+   "daily": 2603,
    "state": "ok"
+  },
+  {
+   "date": "2026-12-28",
+   "history": 0,
+   "daily": 2626,
+   "state": "history incomplete"
   }
  ],
  "issues": [
+  {
+   "kind": "history_incomplete",
+   "date": "2026-12-28",
+   "detail": "history has 0 of ~2614 stocks; the daily file has 2626",
+   "fixable": true
+  },
   {
    "kind": "hole",
    "date": "2026-12-17",
@@ -127,5 +133,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-28T11:34:54Z"
+ "generated_utc": "2026-12-28T23:50:26Z"
 }
