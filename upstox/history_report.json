@@ -1,17 +1,18 @@
 {
- "when": "2026-12-25T19:36:35.907717Z",
+ "when": "2026-12-28T23:38:16.758047Z",
  "range": [
-  "2026-12-18",
-  "2026-12-25"
+  "2026-12-21",
+  "2026-12-28"
  ],
  "stocks_requested": 2652,
- "fetched": 2628,
+ "fetched": 2627,
  "empty": [
   "ASSAMENT",
   "ELCIDIN",
   "MITTAL",
   "WILLAMAGOR",
-  "KALYANI"
+  "KALYANI",
+  "SAMBANDAM"
  ],
  "no_upstox_key": [
   "ABCOTS",
@@ -35,7 +36,7 @@
   "SELMC"
  ],
  "errors": [],
- "bars": 13066,
+ "bars": 10628,
  "complete": true,
  "stopped_early": false,
  "years_written": [
