@@ -1,18 +1,16 @@
 {
- "when": "2026-12-28T23:38:16.758047Z",
+ "when": "2026-12-29T21:06:23.731972Z",
  "range": [
-  "2026-12-21",
-  "2026-12-28"
+  "2026-12-22",
+  "2026-12-29"
  ],
- "stocks_requested": 2652,
- "fetched": 2627,
+ "stocks_requested": 2653,
+ "fetched": 2628,
  "empty": [
-  "ASSAMENT",
   "ELCIDIN",
-  "MITTAL",
   "WILLAMAGOR",
   "KALYANI",
-  "SAMBANDAM"
+  "MUKESHB"
  ],
  "no_upstox_key": [
   "ABCOTS",
@@ -33,10 +31,12 @@
   "HITECHCORP",
   "PARSVNATH",
   "VIVIMEDLAB",
-  "SELMC"
+  "LASA",
+  "SELMC",
+  "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 10628,
+ "bars": 10718,
  "complete": true,
  "stopped_early": false,
  "years_written": [
