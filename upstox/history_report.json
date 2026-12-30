@@ -1,16 +1,15 @@
 {
- "when": "2026-12-29T21:06:23.731972Z",
+ "when": "2026-12-30T20:33:16.279684Z",
  "range": [
-  "2026-12-22",
-  "2026-12-29"
+  "2026-12-23",
+  "2026-12-30"
  ],
  "stocks_requested": 2653,
  "fetched": 2628,
  "empty": [
   "ELCIDIN",
   "WILLAMAGOR",
-  "KALYANI",
-  "MUKESHB"
+  "KALYANI"
  ],
  "no_upstox_key": [
   "ABCOTS",
@@ -25,6 +24,7 @@
   "ROML",
   "SHUKRAPHAR",
   "TAJGVK",
+  "TCIEXP",
   "UMIYA-MRO",
   "VIRAT",
   "GFSTEELS",
@@ -36,7 +36,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 10718,
+ "bars": 10613,
  "complete": true,
  "stopped_early": false,
  "years_written": [
