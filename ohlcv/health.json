@@ -4,12 +4,6 @@
  "universe": 2614,
  "days": [
   {
-   "date": "2026-12-09",
-   "history": 2618,
-   "daily": 2618,
-   "state": "ok"
-  },
-  {
    "date": "2026-12-10",
    "history": 2618,
    "daily": 2617,
@@ -90,7 +84,13 @@
   {
    "date": "2026-12-30",
    "history": 38,
-   "daily": 2629,
+   "daily": 2621,
+   "state": "history incomplete"
+  },
+  {
+   "date": "2026-12-31",
+   "history": 0,
+   "daily": 2631,
    "state": "history incomplete"
   }
  ],
@@ -98,7 +98,13 @@
   {
    "kind": "history_incomplete",
    "date": "2026-12-30",
-   "detail": "history has 38 of ~2614 stocks; the daily file has 2629",
+   "detail": "history has 38 of ~2614 stocks; the daily file has 2621",
+   "fixable": true
+  },
+  {
+   "kind": "history_incomplete",
+   "date": "2026-12-31",
+   "detail": "history has 0 of ~2614 stocks; the daily file has 2631",
    "fixable": true
   },
   {
@@ -236,20 +242,8 @@
   }
  ],
  "unfixable_holes": 0,
- "quarantine_total": 55,
+ "quarantine_total": 29,
  "quarantine_recent": [
-  [
-   "2026-12-16",
-   "ARCOTECH",
-   "1-day move +339% (possible unadjusted split/bonus)",
-   "9.66"
-  ],
-  [
-   "2026-12-16",
-   "TANFACIND",
-   "1-day move +24528% (possible unadjusted split/bonus)",
-   "3558.8"
-  ],
   [
    "2026-12-23",
    "MITTAL",
@@ -259,5 +253,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-31T10:59:31Z"
+ "generated_utc": "2026-12-31T20:56:54Z"
 }
