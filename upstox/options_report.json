@@ -1,24 +1,24 @@
 {
- "when_ist": "2026-12-30T23:49",
- "trading_day": "2026-12-29",
+ "when_ist": "2027-01-01T00:00",
+ "trading_day": "2026-12-30",
  "underlyings": {
   "NIFTY": {
    "key": "NSE_INDEX|Nifty 50",
    "expiries": [
     {
      "expiry": "2027-01-05",
-     "rows": 170
+     "rows": 176
     },
     {
      "expiry": "2027-01-12",
-     "rows": 170
+     "rows": 176
     },
     {
      "expiry": "2027-01-19",
-     "rows": 168
+     "rows": 174
     }
    ],
-   "rows": 508,
+   "rows": 526,
    "errors": []
   },
   "BANKNIFTY": {
@@ -34,10 +34,10 @@
     },
     {
      "expiry": "2027-03-30",
-     "rows": 238
+     "rows": 242
     }
    ],
-   "rows": 998,
+   "rows": 1002,
    "errors": []
   },
   "FINNIFTY": {
@@ -45,7 +45,7 @@
    "expiries": [
     {
      "expiry": "2027-01-25",
-     "rows": 248
+     "rows": 256
     },
     {
      "expiry": "2027-02-23",
@@ -53,10 +53,10 @@
     },
     {
      "expiry": "2027-03-30",
-     "rows": 92
+     "rows": 100
     }
    ],
-   "rows": 478,
+   "rows": 494,
    "errors": []
   },
   "MIDCPNIFTY": {
@@ -68,16 +68,16 @@
     },
     {
      "expiry": "2027-02-23",
-     "rows": 272
+     "rows": 274
     },
     {
      "expiry": "2027-03-30",
-     "rows": 154
+     "rows": 162
     }
    ],
-   "rows": 774,
+   "rows": 784,
    "errors": []
   }
  },
- "total_rows": 2758
+ "total_rows": 2806
 }
