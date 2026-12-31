@@ -1,11 +1,11 @@
 {
- "when": "2026-12-30T20:33:16.279684Z",
+ "when": "2026-12-31T20:47:43.640127Z",
  "range": [
-  "2026-12-23",
-  "2026-12-30"
+  "2026-12-24",
+  "2026-12-31"
  ],
- "stocks_requested": 2653,
- "fetched": 2628,
+ "stocks_requested": 2657,
+ "fetched": 2632,
  "empty": [
   "ELCIDIN",
   "WILLAMAGOR",
@@ -36,18 +36,12 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 10613,
+ "bars": 10507,
  "complete": true,
  "stopped_early": false,
  "years_written": [
   "2026"
  ],
- "big_jumps_over_35pct": [
-  {
-   "symbol": "SBCL",
-   "date": "2026-12-24",
-   "move_pct": -66.9
-  }
- ],
+ "big_jumps_over_35pct": [],
  "note": "Upstox prices are not adjusted for splits/bonus: a big one-day jump that is really a split is listed in big_jumps."
 }
