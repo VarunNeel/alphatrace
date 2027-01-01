@@ -1,8 +1,14 @@
 {
  "status": "warn",
- "last_history_date": "2026-12-30",
+ "last_history_date": "2026-12-31",
  "universe": 2614,
  "days": [
+  {
+   "date": "2026-12-09",
+   "history": 2618,
+   "daily": 2618,
+   "state": "ok"
+  },
   {
    "date": "2026-12-10",
    "history": 2618,
@@ -65,53 +71,42 @@
   },
   {
    "date": "2026-12-24",
-   "history": 2622,
+   "history": 2623,
    "daily": 2604,
    "state": "ok"
   },
   {
    "date": "2026-12-28",
-   "history": 2622,
+   "history": 2623,
    "daily": 2622,
    "state": "ok"
   },
   {
    "date": "2026-12-29",
-   "history": 2621,
+   "history": 2622,
    "daily": 2622,
    "state": "ok"
   },
   {
    "date": "2026-12-30",
-   "history": 38,
-   "daily": 2621,
-   "state": "history incomplete"
-  },
-  {
-   "date": "2026-12-31",
-   "history": 0,
-   "daily": 2631,
-   "state": "history incomplete"
+   "history": 2622,
+   "daily": 2604,
+   "state": "ok"
   }
  ],
  "issues": [
-  {
-   "kind": "history_incomplete",
-   "date": "2026-12-30",
-   "detail": "history has 38 of ~2614 stocks; the daily file has 2621",
-   "fixable": true
-  },
-  {
-   "kind": "history_incomplete",
-   "date": "2026-12-31",
-   "detail": "history has 0 of ~2614 stocks; the daily file has 2631",
-   "fixable": true
-  },
   {
    "kind": "hole",
    "date": "2026-12-17",
    "symbol": "MAHSCOOTER",
    "detail": "MAHSCOOTER is missing 7 trading day(s): 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14\u2026",
+   "fixable": true
+  },
+  {
+   "kind": "hole",
+   "date": "2026-12-23",
+   "symbol": "20MICRONS",
+   "detail": "20MICRONS is missing 1 trading day(s): 2026-12-23",
    "fixable": true
   },
   {
@@ -253,5 +248,5 @@
  ],
  "repaired_rows": 0,
  "repair_mode": false,
- "generated_utc": "2026-12-31T20:56:54Z"
+ "generated_utc": "2027-01-01T11:09:14Z"
 }
