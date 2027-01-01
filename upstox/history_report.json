@@ -1,21 +1,23 @@
 {
- "when": "2026-12-31T20:47:43.640127Z",
+ "when": "2027-01-01T21:08:58.589672Z",
  "range": [
-  "2026-12-24",
-  "2026-12-31"
+  "2026-12-25",
+  "2027-01-01"
  ],
- "stocks_requested": 2657,
- "fetched": 2632,
+ "stocks_requested": 2658,
+ "fetched": 2631,
  "empty": [
   "ELCIDIN",
   "WILLAMAGOR",
-  "KALYANI"
+  "KALYANI",
+  "TITANSEC"
  ],
  "no_upstox_key": [
   "ABCOTS",
   "DRAGARWQ",
   "ELPROINTL",
   "HAMPTON",
+  "HEADSUP",
   "HINDWAREAP",
   "ICICIPRULI",
   "LAL",
@@ -36,11 +38,12 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 10507,
+ "bars": 10691,
  "complete": true,
  "stopped_early": false,
  "years_written": [
-  "2026"
+  "2026",
+  "2027"
  ],
  "big_jumps_over_35pct": [],
  "note": "Upstox prices are not adjusted for splits/bonus: a big one-day jump that is really a split is listed in big_jumps."
